@@ -2,7 +2,9 @@
 
 ## The Artifact
 
-[View or download the Make 11 infographic (PDF)](Jay%20Make%2011-%20Infographic.pdf)
+<iframe src="Content%20Moderation%20-%20InfoGraphic%20%281%29.pdf" title="Content Moderation infographic" width="100%" height="800"></iframe>
+
+[Open or download the Content Moderation infographic (PDF)](Content%20Moderation%20-%20InfoGraphic%20%281%29.pdf)
 
 ## Process Notes
 How did you make this?
