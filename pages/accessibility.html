@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Accessibility information for Jaylyn's DH 101 portfolio.">
+  <title>Accessibility Statement — Jaylyn</title>
+  <script>
+    const savedTheme = localStorage.getItem("theme");
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = savedTheme || (prefersDark ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html" aria-label="Jaylyn, home">J<span>.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html#makes">Makes</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#cv">CV</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span class="theme-label">Dark mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="section accessibility-page" id="top">
+    <h1>Accessibility Statement</h1>
+    <p>This site was built by Jaylyn Hayward for DH 101 in Spring 2026. It is a public, growing portfolio of class projects and reflections. The “Class makes” section groups projects by week, and each project link describes the work it opens.</p>
+
+    <h2>Accessibility features</h2>
+    <ul>
+      <li>Images in the Week 1–8 project pages have descriptive alternative text. The Week 3 animated meme's alt text describes its subject and movement.</li>
+      <li>The page uses headings and navigation landmarks to organize the content. Links describe their destinations rather than using phrases such as “click here.”</li>
+      <li>Interactive elements can be reached by keyboard and show a visible focus outline. The theme switch is a labeled button whose state is announced to assistive technology.</li>
+      <li>The site offers light and dark themes, and initially follows the device's preferred color scheme unless a theme has already been saved.</li>
+    </ul>
+
+    <h2>Color contrast</h2>
+    <p>I checked the site's text colors with the <a href="https://webaim.org/resources/contrastchecker/">WebAIM Contrast Checker</a>. These tested text/background combinations meet WCAG AA's 4.5:1 minimum for normal text:</p>
+    <div class="contrast-table-wrap">
+      <table class="contrast-table">
+        <caption>WebAIM contrast check results</caption>
+        <thead>
+          <tr>
+            <th scope="col">Theme and use</th>
+            <th scope="col">Text color</th>
+            <th scope="col">Background color</th>
+            <th scope="col">Contrast</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Light theme muted text</th>
+            <td><code>#696A62</code></td>
+            <td><code>#F6F5F0</code></td>
+            <td>5.01:1</td>
+          </tr>
+          <tr>
+            <th scope="row">Light theme status label</th>
+            <td><code>#4B6944</code></td>
+            <td><code>#E5EBDF</code></td>
+            <td>5.07:1</td>
+          </tr>
+          <tr>
+            <th scope="row">Dark theme muted text</th>
+            <td><code>#A1A298</code></td>
+            <td><code>#191A18</code></td>
+            <td>6.76:1</td>
+          </tr>
+          <tr>
+            <th scope="row">Dark theme status label</th>
+            <td><code>#B4CC9B</code></td>
+            <td><code>#30382C</code></td>
+            <td>6.97:1</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The theme button's border also meets WCAG's 3:1 contrast requirement for user interface components: 3.43:1 in light mode and 3.94:1 in dark mode.</p>
+
+    <h2>Ongoing work</h2>
+    <p>This portfolio is still in progress, and accessibility is an ongoing part of adding and revising work. I will continue to provide alt text for new images and review the site as it grows.</p>
+    <p><a href="../index.html">Return to Jaylyn's DH 101 portfolio</a></p>
+  </main>
+</body>
+</html>

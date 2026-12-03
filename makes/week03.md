@@ -3,7 +3,7 @@
 **Name:** Jaylyn
 
 ## The Artifact
-![IShowSpeed "I need this" Meme Artifact](speed_i_need_this_meme.gif)
+![Animated remix of the “Please Speed, I need this” meme, using my selfie with progressive zooms, laughter tremors, and dialogue subtitles](speed_i_need_this_meme.gif)
 
 An animated meme recreating the viral IShowSpeed "Please Speed, I need this..." moment using my selfie, featuring progressive zooming, laughter tremors, and dynamic dialogue subtitles.
 

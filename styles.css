@@ -3,9 +3,10 @@
   --background: #f6f5f0;
   --surface: #fffefa;
   --text: #24251f;
-  --muted: #77786f;
+  --muted: #696a62;
   --line: #dfded6;
-  --accent: #55734d;
+  --control-border: #83857a;
+  --accent: #4b6944;
   --accent-soft: #e5ebdf;
   --image-label: #24251f;
   --shadow: 0 18px 55px rgb(36 37 31 / 8%);
@@ -23,6 +24,7 @@
   --text: #eeeee6;
   --muted: #a1a298;
   --line: #383a34;
+  --control-border: #77796f;
   --accent: #b4cc9b;
   --accent-soft: #30382c;
   --image-label: #191a18;
@@ -103,7 +105,7 @@ button {
   align-items: center;
   gap: 8px;
   padding: 0 12px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--control-border);
   border-radius: 999px;
   background: transparent;
   color: var(--text);
@@ -475,6 +477,59 @@ h2 {
 
 .back-top {
   color: var(--muted);
+}
+
+.accessibility-page h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.05;
+}
+
+.accessibility-page h2 {
+  margin-top: 2.5rem;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.accessibility-page p,
+.accessibility-page li {
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.accessibility-page a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.contrast-table-wrap {
+  overflow-x: auto;
+}
+
+.contrast-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.contrast-table caption {
+  padding: 0.75rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.contrast-table th,
+.contrast-table td {
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+}
+
+.contrast-table code {
+  font: inherit;
+  font-variant-numeric: tabular-nums;
 }
 
 :focus-visible {

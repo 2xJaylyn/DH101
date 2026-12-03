@@ -1,19 +1,19 @@
 # Week 8 – Networks of Knowledge & Power
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
 
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
+![Network diagram mapping social media platforms and organizations, with Meta Platforms near the center and arrows connecting companies and platforms](week08-network-map.png)
 
-## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
+[Open the interactive social media network map in Kumu](https://embed.kumu.io/53de235701d4fda069e45a63bcb8612d).
 
-## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+### Network Analysis
+
+The most central node is Meta Platforms. Meta Platforms on my networking map are connected to a lot of the social media on my map. It seems like Meta is taking over because, funny enough, it's connected to the top social media platforms globally that people use every day, which you can see on my map. This shows that, and this is because Meta Platforms is buying these social media platforms; before, most of them weren't created or owned by Meta until they got bigger and Meta Platforms took over them. Meta Platforms emerged with Instagram, Threads, Facebook, Messenger, and WhatsApp. These are the ones you would've thought were all competitors and compete with one another; actually, they all have the same team because they are all under Meta Platforms, so they essentially work together. What was surprising for me was some of the smaller apps or ones that are mainly on browsers. Apps like Apple, Snapchat, Roblox, Reddit, and Telegram are owned by themselves and under their own corporations and co-owners. I would have thought that even though they are not the biggest in the world, they would have bigger shareholders and be owned by Microsoft or Amazon, or Meta Platforms, but they are actually owned by themselves. This shows their independence in the market, where they don’t want to be owned or bought out. They are doing it themselves with their own teams because, knowing Meta, they'd try to buy platforms like Apple, Roblox, Reddit, and Telegram. Still, they're so big independently that they aren't selling out for a deal or check to get bought out. What is missing from this network is the data centers and mining centers and bigger things that create these chips and technology for the companies. Yes, different companies and people run them with their own morals on their social media platforms, but their devices are still made by the same people. Samsung makes products for Apple; Meta Platforms use the same technology and device chips as Roblox; they all go to the same manufacturers and mining sites to get the resources that run these billion/trillion-dollar businesses. If we had that, we'd see a gigantic connection where all these social media apps funnel into one or a few of the biggest manufacturing companies, inside and outside the United States, that create the technology and software resources for every single one of these major social media platforms.
+
+### Artist's Statement
+
+My network reveals power. It shows power because, as I mentioned, Microsoft and Meta Platforms were the main owners of all the social media platforms that I had in my network. Meta Platforms: when these apps first came out, like Instagram, they didn’t own it, but Meta Platforms is taking over social media and integrating its own sets of rules, addictions, features, and ways to make money and ads out of us, which are the users. It shows how big companies like Microsoft and Meta Platforms are trying to take over the social media market, especially the ones we use the most, and turn it into an oligopoly. They control what goes into our brains and are no longer the original owners who once made the app and sold us out for some money, and let these greedy billionaires take over what we consume on our devices like our tablets, laptops, and iPhones. So this network reveals that when you have power you can control mostly anything you want in society and the market as long as you also have a lot of money because rich money speaks. The visible ones are the bigger social media platforms where it shows the companies, but what's a bit surprising, but not at the same time, is that a lot of the smaller social media platforms, or more like websites like Reddit, and Monkey and TextNow, we can’t see who owns them or much about it. Most of the ones that aren't really apps or as big, we don’t know much about, and this can be a good or a bad thing. They are still inherently big but just not as big as Instagram, TikTok, and YouTube. Despite their large influence, we don’t know their true intentions or what they do with our data or who the shareholders of these applications and websites are, because they aren't big enough for big companies and people to do intensive research, or big corporations and data centers that work on these apps. So the people of the apps can be doing anything with our data, and we wouldn’t know much about it because no one is checking them. A different network would tell a different story because, just like I mentioned before, if this was the mapping we did with AI infrastructure, we would see all the mining centers, data centers, and labor that goes into it and see that all of these companies actually overlap on the back-end sides of stuff. On the resources, chips, and devices to make these apps and software run, they run to the same big guys to make this technology and parts for them so they can be the biggest to do it. If we connected both maps, we would see that very clearly and start to realize that these out-of-country chip makers are the real ones who run social media because, without them, all the AI being integrated and new software and addictive media wouldn’t be possible if, all of a sudden, they stopped serving us the parts we need to make this possible.
+
+## Accessibility
+
+For information about accessibility features and the site's color contrast, see the [Accessibility Statement](../pages/accessibility.html).
