@@ -16,11 +16,13 @@ The game uses wrong-answer and restart mechanics. Villains appear as bosses on e
 
 ## Reflection
 
-Building the game showed that even a simple interactive work requires extensive prompts, scripts, wording, and connections. Eva and Jaylyn spent substantial time writing 30 questions plus the levels and endings for a game that could take about ten minutes to play.
+Building the game showed that even a simple interactive work requires extensive prompts, scripts, wording, and connections. Eva and Jaylyn spent substantial time writing 30 questions, three levels, and several endings for a game that could take about ten minutes to play.
 
-AI collaboration worked best for the coding aspects because the collaborators had limited coding experience. They supplied the complete outline and made choices about the story, questions, floors, and endings. AI helped with technical coding support, rather than replacing the game's creative design.
+AI collaboration worked best for the coding aspects because the collaborators had limited coding experience. They supplied the complete outline and made choices about the story, questions, floors, and endings. AI helped with technical coding support rather than replacing the game's creative design. The distinction matters: AI made implementation more accessible, but it did not decide what players would learn or how the Aztec-temple setting would operate as a narrative.
 
-In a future revision, they would consider adding music, visual characters, sound effects, additional endings, and more branching depth. Randomized questions could also allow the game to offer a fresh experience after each playthrough.
+Play changed the relationship between authors and audiences. Correct answers move a player toward successful endings, while wrong answers activate villains or restart mechanics. These rules turn Spanish study into a structured system of risk and reward. They also show that game design is not a neutral container for knowledge: it determines what counts as progress, failure, and a desirable ending.
+
+In a future revision, the team would consider music, visual characters, sound effects, additional endings, and more branching depth. Randomized questions could offer a fresh experience after each playthrough. These possibilities demonstrate that AI can accelerate coding and scripting, but human choices still define the learning goals, narrative meaning, and ethical limits of the game.
 
 ## Attribution & AI Use
 - **Tools:** Twine, ChatGPT, and a shared Google Doc.

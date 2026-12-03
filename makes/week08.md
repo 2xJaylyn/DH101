@@ -18,6 +18,22 @@ My network reveals power. It shows power because, as I mentioned, Microsoft and 
 
 For information about accessibility features and the site's color contrast, see the [Accessibility Statement](../pages/accessibility.html).
 
+## Reflection
+
+This network makes visible what data-collection and visualization choices place at the center. Meta Platforms appears central because of the ownership relationships I selected, while smaller platforms appear less connected and less visible. The map is not a neutral representation of the whole social-media industry. It is an argument shaped by my sources, categories, and decisions about which relationships to include.
+
+The network reveals concentration of ownership, but it also hides the manufacturing, mining, moderation, and data-center work that supports the platforms. D'Ignazio and Klein's argument about visible and missing data helps explain this limitation: an absence can be as consequential as a displayed node. The map may make a familiar oligopoly easier to see while leaving less publicly accessible labor out of view.
+
+The course reading on curation and creativity clarifies that selecting nodes is itself a creative act. I had to decide what counted as an entity, which ownership links mattered, and how to represent uncertainty. A different curator could make Apple, Samsung, Roblox, or content moderators equally central and tell a different story. The network's value comes from showing the partial view openly and encouraging viewers to question both its structure and its omissions.
+
 ## Course Reading: Chapter 7
 
 The course reading on curation and creativity can be used to interpret this network as a curated argument rather than a neutral collection of nodes. Every selection, relationship, and missing group changes the story the map tells. I chose visible ownership links and central platform relationships, but that choice excludes less visible labor and infrastructure; the resulting network should be read as one curated view, not the complete social-media system.
+
+## Attribution & AI Use
+- **Tools:** Kumu and public web research.
+- **Sources:** Public company pages and information used to identify platform ownership relationships.
+- **Prompts:** No generative-AI prompt was used to create the network.
+- **Human decisions:** I selected the nodes, ownership relationships, categories, centrality, and interpretation.
+- **AI use:** No generative-AI tool was used for the network's data or visual arrangement.
+- **Licensing:** The network diagram is my original course visualization. External platform names and logos remain the property of their respective organizations.

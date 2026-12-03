@@ -32,6 +32,14 @@ I think these corporations are connected through shared data centers, manufactur
 
 My map is limited by the locations I could find and verify. If a CEO, a mine worker, or someone with access to internal company information made the map, it might show many more places around the world. It could reveal locations in Asia, Africa, Russia, Mexico, and elsewhere that are not apparent from public sources. A different mapmaker and different access to information could therefore tell a very different story.
 
+## Reflection
+
+Mapping made visible the difference between information, interpretation, and certainty. I chose visible public locations and combined them into a map that supports an argument about corporate networks. However, a precise marker could look more reliable than the source behind it. I therefore distinguished exact addresses from cities or countries when the company did not publish a street location.
+
+The project connects to Data Feminism by showing how power determines whose infrastructure is easy to find. Public maps, company reports, and search results made some sites visible while keeping contractors, planned facilities, and outsourced labor difficult to locate. That uneven visibility shapes whose community appears in public decisions about land and development.
+
+ChatGPT suggestions served as leads rather than evidence. I checked possible locations against Google Search and the assignment list before deciding whether to include them. The reflection shows that AI can generate research starting points, but human judgment remains responsible for verification, representation, and honest discussion of uncertainty.
+
 ## Attribution
 
 - **Sources consulted:** Google Search and Google Maps; *OpenAI AI Data Centers (2026) | 10 Locations, 7.1 GW*; *Anthropic’s 15+ GW Data Center Build: Claude’s Compute, Campuses, and Chips*; and the AI Now Institute search results for “open ai data centers.”

@@ -15,7 +15,11 @@ The first prompt did not reproduce every detail with the exact visual and narrat
 ## Reflection
 ### AI and narrative patterns
 
-This remake works through a recognizable story pattern: a claim of need, a repeated plea, escalating reaction, and a punchline built around the repeated line. AI tools can reproduce and combine recognizable narrative patterns from existing media, but they do not understand the meme's cultural context in the same way a person does. My choices in the artifact—matching the selfie to the original moment, showing increasingly exaggerated reaction, and timing the subtitles—shape that pattern into a specific remix.
+Authenticity becomes complicated when an identity is represented through AI. In this project, the generator did not invent my skateboarding story, but it organized that story into familiar visual and narrative patterns. The sequence of panels, characters, dialogue, and skateboard details came from the prompt and my personal experience. The generator influenced how those elements looked and interpreted details that I did not describe precisely.
+
+This is neither pure AI authorship nor a completely human-authored image. Human decisions gave the work its meaning: I supplied the event, chose which injuries and objects mattered, and decided how the panels should communicate the story. The AI contributed visual composition and language, but it could not know why a detail felt funny, painful, or important. In that sense, authenticity is not measured by whether a human or machine touched the file; it depends on whether the maker honestly represents experience and makes accountable choices.
+
+The project also demonstrated how AI can flatten cultural or personal specificity. It can repeat conventions that appear in training material and make the same moment look more generic. That risk required me to check the output, revise the prompt, and preserve the human perspective. The final comic is authentic because it documents my story and clearly distinguishes the personal decisions I made from the machine-generated panel imagery.
 
 ## Attribution & AI Use
 - **Tools used:** ChatGPT.

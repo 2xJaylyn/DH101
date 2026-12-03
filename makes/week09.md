@@ -20,7 +20,15 @@ The first Spider-Man-style prompt was blocked because it closely referenced thir
 
 The human controlled the source photograph, subject identity, cultural themes, and direction of each revision. The AI controlled composition, landmarks, colors, framing, and some visual details. Repeated prompting showed that a more complicated or highly stylized request can change more than the intended style.
 
-I judged the outputs by how well they fit my intended channel branding rather than by assuming that every generated detail was accurate. In my experience, later iterations were increasingly divergent from the original image and could alter faces, body structure, and composition.
+I judged the outputs by how well they fit my intended Spanish-learning and travel branding rather than assuming that every generated detail was accurate. In my experience, later iterations were increasingly divergent from the original image and could alter faces, body structure, and composition. That tension challenged the idea that an AI system simply follows a human's instructions.
+
+The human role remained real but collaborative. I chose the source image, defined the cultural subjects, interpreted the results, rejected the direct Spider-Man request, and revised the prompt for a less explicit style. The machine produced visual possibilities that I could not precisely control. My choices gave the work direction, but AI novelty emerged from the interaction between prompt and system.
+
+## Curation and Creativity
+
+Chapter 7's discussion of curation and creativity provides a useful way to read this series. The result is not simply a collection of AI outputs: I chose the reference photo, kept or rejected details, organized the variations, and selected the sequence that communicates my idea of a Spanish-learning and travel brand.
+
+The same selection process also limits the result. A polished or superhero-inspired style can hide less successful iterations and present the creative process as a smooth progression rather than a series of uncertain choices. The displayed set is therefore a curated argument about prompt engineering, human direction, and the unpredictable visual decisions made by the generator.
 
 ## Attribution & AI Use
 

@@ -49,6 +49,10 @@ Making this map showed that a digital map is an argument, not a neutral view. I 
 
 The mapping process also revealed how difficult it can be to verify the systems behind a digital platform. A public map can make infrastructure visible, but it can also reproduce gaps in access and knowledge. My process required checking ChatGPT suggestions against available sources and avoiding claims that the map could not support.
 
+The course reading on Data Feminism explains that who is visible and who is missing reflects unequal access to data and power. I tried to represent verified, approximate, and unverified locations differently, but every category still came from publicly available information. That limitation mattered because a precise-looking pin can imply more certainty than its source supports.
+
+The map became a critical artifact by documenting what I could verify and explaining what remained hidden. It changed my understanding of AI infrastructure: data centers and devices depend on shared manufacturing, extraction, labor, and private decisions. Human judgment was required not only to place points, but to decide which missing information should be identified openly.
+
 ## Attribution & AI Use
 - **Tools:** Google Search and Google My Maps.
 - **Sources:** Public search results, the assignment sources, and reports linked in the Google My Maps project.

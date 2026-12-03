@@ -12,9 +12,11 @@ The instructor noted that the meme is difficult to claim as original because AI-
 
 ## Reflection
 
-Remixing a meme changes it into a recognizable pattern rather than an entirely original form. In this GIF, the repeated plea, zooming reaction, and timing rely on an existing IShowSpeed moment and make the remix readable as part of that visual culture. AI helped generate the visual material and tended toward familiar-looking details, while I chose the sequence, pace, and presentation.
+Remixing a meme changes it into a recognizable pattern rather than an entirely original form. In this GIF, the repeated plea, zooming reaction, and timing rely on an existing IShowSpeed moment and make the remix readable as part of that visual culture. AI helped generate visual material that tended toward familiar-looking details, while I chose the sequence, pace, and presentation.
 
-The process made clear the difference between source, generation, and human decision. ChatGPT could produce image details, but it did not determine why the sequence should escalate or how the meme should connect to my experience. Those choices came from me. The result also shows why attribution matters: claiming the generated face or every visual detail as purely human work would misrepresent the process.
+The process made clear the difference between source, generation, and human decision. ChatGPT could produce image details, but it did not determine why the sequence should escalate or how the meme should connect to my experience. The course concept of remix culture helps explain that every “new” version carries earlier patterns, copyright restrictions, platform conventions, and recognizable performances. My remix is creative because it selects and rearranges those patterns, not because it begins outside them.
+
+The result also shows why attribution matters: claiming the generated face or every visual detail as purely human work would misrepresent the process. I should identify which components came from AI, which came from the existing meme, and which came from my editing decisions. Those distinctions prevent visual fluency from becoming an excuse to hide the labor and sources behind the final artifact.
 
 ## Attribution & AI Use
 - **Tool:** AI-assisted image generation followed by GIF/remix editing.
