@@ -17,3 +17,7 @@ My network reveals power. It shows power because, as I mentioned, Microsoft and 
 ## Accessibility
 
 For information about accessibility features and the site's color contrast, see the [Accessibility Statement](../pages/accessibility.html).
+
+## Course Reading: Chapter 7
+
+The course reading on curation and creativity can be used to interpret this network as a curated argument rather than a neutral collection of nodes. Every selection, relationship, and missing group changes the story the map tells. I chose visible ownership links and central platform relationships, but that choice excludes less visible labor and infrastructure; the resulting network should be read as one curated view, not the complete social-media system.

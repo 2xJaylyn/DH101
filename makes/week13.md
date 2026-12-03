@@ -2,22 +2,25 @@
 
 ## The Artifact
 
-A satirical campaign poster imagining an AI candidate in a 2052 presidential election.
-
-![Satirical campaign poster showing a ChatGPT robot candidate at a podium outside the White House, with a headline about a 2052 election.](AI%20Presidency%20News%20Post%21.png)
-
 [Download the original Make 12 - Jay Word document](Make%2012%20-%20Jay.docx)
 
+![AI Presidency news report imagining a chatbot presidency in 2052](ai-presidency-news-post.png)
+
+[Open the Canva news-report design](https://canva.link/wdexxk11b20nrsc)
+
 ## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
+
+I used Canva and a news-report template to imagine a 2052 future in which AI systems have gained political influence. I used a fictional headline format to exaggerate present trends in AI dependence, election distrust, social conflict, and resource use.
+
+ChatGPT helped create the background image. Canva supplied the visual template and layout inspiration.
 
 ## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
+
+The design depicts a deliberately exaggerated future in which a chatbot could run for president. I placed it in 2052 to explore how present dependence on AI assistants might become a broader demand for AI leadership. The scenario is not presented as a prediction: it is a satirical way to examine the assumption that AI might become less biased or more capable of leading than human beings.
+
+I argue that this future is avoidable rather than inevitable. It is sustained by current patterns of labor replacement, water and energy use, political polarization, data-center expansion, and dependence on bots for decisions that were previously handled through human relationships or institutions. Avoiding it would require global cooperation, stronger regulation of AI development, and public decisions that prioritize human needs and planetary resources over continued expansion.
 
 ## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+- **Tools:** ChatGPT and Canva.
+- **What AI generated:** ChatGPT helped create the background image.
+- **What I changed or decided:** I selected the news-report format, 2052 setting, headline, layout, and critical framing.

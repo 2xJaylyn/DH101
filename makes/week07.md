@@ -2,6 +2,8 @@
 
 ## The Artifact
 
+[Download the Make 7 Word submission](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
+
 [Open my AI infrastructure map in Google My Maps](https://www.google.com/maps/d/edit?mid=1N86dIVbvMslqVm61TfQGK13KbQ3nxnY&usp=drive_link). You may need permission to view the map.
 
 ## Research Documentation
@@ -21,6 +23,10 @@ I was surprised that major AI and technology companies share mining sites and ma
 ## Artist's Statement
 
 My map makes an argument about the visibility of AI infrastructure. Most of the locations I found are in the United States, with fewer in places such as Asia and Russia. I expected to find more locations in Asia because of its role in producing chips and memory. I also expected to find more mining sites in Africa because of the region's mineral resources. These gaps made me wonder whether infrastructure exists in places where I could not find public location information.
+
+### Accessibility insight
+
+Mapping also shows who can and cannot easily access information about AI infrastructure. Public company pages, maps, and search results make some locations visible, while workers, under-construction facilities, private addresses, and outside-the-country operations remain difficult to locate. A map centered on verified public access can therefore make powerful systems more visible to users while also exposing gaps in the evidence available to the public.
 
 I think these corporations are connected through shared data centers, manufacturers, and mining sites, even when they compete. This connects to ideas about power and visibility in *Data Feminism*: powerful organizations can make some parts of their infrastructure visible while keeping other locations difficult for the public to find. I believe people deserve to know what kinds of buildings are being developed in their communities and how the land is being used.
 

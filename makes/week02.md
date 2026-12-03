@@ -2,6 +2,8 @@
 
 ## The Artifact
 
+[Open the Make 2 AI selfie submission PDF](AI%20Selfie%20-%20Jaylyn%20Hayward%20%281%29.pdf)
+
 I used a written description of my appearance to ask an AI image generator to create a selfie-style portrait. I then revised the prompt to clarify details I had left out.
 
 ### First prompt
@@ -25,6 +27,12 @@ I used ChatGPT to generate an AI selfie from a text description of my appearance
 ### Where do you see yourself in the image — and where do you not?
 
 I see myself in the first image. It looks a lot like me, although the image looks more feminine and more clean-cut than I do. The haircut and locs look freshly retwisted, and the face is slimmer than mine. Otherwise, it feels like a very polished version of me.
+
+### Gender representation
+
+The first generated portrait looked more feminine than I do. I then clarified in the revised prompt that I am a boy, but gender clarification alone did not make the revised image more accurate. Instead, the generator changed multiple facial features and added jewelry, showing that a more gender-specific prompt can still produce a representation that differs from the person described.
+
+### Prompt specificity and accuracy
 
 When I added more details for the second image, I felt the result looked less like me. I clarified that I am a boy, described my haircut and locs as less fresh, and included my age. Instead of just adjusting those details, the image changed many of my facial features and looked like a different person. It added earrings, even though I do not wear them, and made my skin darker than it is. It also darkened the background, which I had not asked it to change. The comparison showed me that adding more detail to a prompt does not always make the result more accurate; sometimes the AI changes details I wanted to keep.
 

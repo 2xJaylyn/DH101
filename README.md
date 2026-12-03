@@ -1,6 +1,6 @@
 # DH101
 
-Jaylyn's DH 101 Spring 2026 portfolio: class makes, reflections, and a growing CV.
+Jaylyn's DH 101 Fall 2026 portfolio: class makes, reflections, and a growing CV.
 
 ## Preview the website
 

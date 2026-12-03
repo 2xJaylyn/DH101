@@ -12,6 +12,10 @@ This project explores Edgar Allan Poe's short story “The Cask of Amontillado�
 
 I used the Project Gutenberg eBook of Edgar Allan Poe's “The Cask of Amontillado” as my text. I explored the story in Voyant Tools and used ChatGPT to investigate its historical context and symbolism, then compared three different AI interpretations of the story.
 
+In Voyant, I reviewed the word cloud, frequencies, trends, and links produced from the story text. Before analysis, I removed or excluded less meaningful repeated words where the interface allowed it so that the high-frequency terms would be easier to interpret. This cleaning does not prove which ideas are important, because names and section headings can appear often without carrying the author's central meaning.
+
+The ChatGPT examples below are actual responses generated during this assignment. They are not hypothetical answers written in advance to match the project.
+
 ### Historical Context
 
 I asked ChatGPT what historical and cultural context is important for understanding the story, and to identify anything that might be inaccurate, simplified, or unclear. Its response discussed Carnival and the story's references to Freemasonry. I noted that the story does not specify its location: Italy is suggested, but ChatGPT should not state that the story takes place in Venice as a fact.

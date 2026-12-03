@@ -47,16 +47,16 @@ Use relative paths inside the repo.
 ```markdown
 [Week 01 reflection](../reflections/week01.md)
 [Outside resource](https://example.com)
-![Alt text for image](../assets/images/example.png)
+![Alt text: network diagram of social media platforms](../makes/week08-network-map.png)
 ```
 
 ### Embedding local images
-- Put images in assets/images.
-- From reflections/ or pages/ folders, link with `../assets/images/filename.ext`.
+- Put project images in the matching folder, such as `makes/` or `reflections/`.
+- From a page inside `pages/`, link to a project image with `../makes/filename.ext`.
 - Write helpful alt text that describes the image.
 
 ```markdown
-![Alt text: campus map sketch](../assets/images/campus-sketch.png)
+![Alt text: Voyant analysis of The Cask of Amontillado](../makes/week05-voyant.png)
 ```
 
 ## Code and Quotes
@@ -97,7 +97,7 @@ Here is a footnote.[^1]
 
 ## Course Tips
 - Keep filenames lowercase with hyphens (no spaces).
-- Place images in assets/images and link with ../assets/images/filename.png from pages/.
+- Place images in the project folder and link from `pages/` using a path such as `../makes/filename.png`.
 - Preview markdown in VS Code (built-in) before submitting.
 - Keep headings in order (do not jump from # to ### directly).
 - Use descriptive alt text for images (what someone would miss if the image did not load).
@@ -122,7 +122,7 @@ Write 3-5 sentences answering the question. Focus on what surprised you or chang
 2. What do you still need to learn or clarify?
 
 ## Media (optional)
-![Alt text: short description](../assets/images/example.png)
+![Alt text: short description](../makes/week08-network-map.png)
 ```
 
 Tips for reflections
