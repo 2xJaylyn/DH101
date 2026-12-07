@@ -4,7 +4,11 @@
 
 ## The Artifact
 
-[Open the comic and storytelling PDF](comic-and-storytelling.pdf)
+[Download the original comic PDF](comic-and-storytelling.pdf)
+
+### Comic Preview
+
+![Six-panel comic showing the skateboard story from the start through the crash and ending](comic-preview/comic-only.png)
 
 ## Process Notes
 
