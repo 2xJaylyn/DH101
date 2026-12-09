@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5f0">
-  <meta name="description" content="Jaylyn's digital humanities portfolio: class makes, experiments, and a growing CV.">
+  <meta name="description" content="Jaylyn's digital humanities portfolio: a gallery of digital projects, reflections, and research.">
   <title>Jaylyn — Digital Humanities</title>
   <script>
     const savedTheme = localStorage.getItem("theme");
@@ -18,12 +18,24 @@
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Jaylyn, home">J<span>.</span></a>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="#makes">Makes</a>
+      <a href="#makes">Projects</a>
       <a href="#about">About</a>
+      <a href="curriculum.html">Curriculum</a>
+      <a href="#ethics">Ethics</a>
       <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
         <span class="theme-icon" aria-hidden="true">◐</span>
         <span class="theme-label">Dark mode</span>
       </button>
+      <details class="site-settings">
+        <summary class="settings-summary">Access</summary>
+        <div class="settings-panel" role="group" aria-label="Language and reading settings">
+          <button class="language-toggle" type="button" aria-label="Switch language to Spanish"><span class="language-label">Español</span></button>
+          <button class="read-aloud-toggle" type="button">Read aloud</button>
+          <button class="speech-pause" type="button" hidden>Pause</button>
+          <button class="speech-stop" type="button" hidden>Stop</button>
+          <span class="speech-status visually-hidden" role="status" aria-live="polite"></span>
+        </div>
+      </details>
     </nav>
   </header>
 
@@ -41,7 +53,7 @@
       <div class="section-heading">
         <div>
           <p class="eyebrow">Semester portfolio</p>
-          <h2 id="makes-title">Class makes</h2>
+          <h2 id="makes-title">Selected projects</h2>
         </div>
         <p class="section-note">Experiments, artifacts, and projects from DH 101.</p>
       </div>
@@ -54,7 +66,7 @@
         <div class="featured-info">
           <div>
             <p class="eyebrow">Featured make</p>
-            <h3>A meme, remixed</h3>
+            <h3>Please Speed: The Meme Remix</h3>
             <p>An animated take on the “Please Speed, I need this” moment, made with my selfie.</p>
           </div>
           <span class="round-arrow" aria-hidden="true">↗</span>
@@ -62,23 +74,74 @@
       </a>
 
       <div class="archive-heading">
-        <h3>More from class</h3>
-        <span>Open a week to see its notes and artifact</span>
+        <h3>The collection</h3>
+        <span>Choose an exhibit to view the artifact or read my take.</span>
       </div>
-      <div class="make-list">
-        <a class="make-row" href="markdown-viewer.html?file=makes/week01.md"><span class="make-thumb make-thumb-text">01</span><span class="make-number">01</span><span class="make-title">Reverse Engineering</span><span class="make-status">Make 1</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week02.md"><img class="make-thumb" src="makes/week02-ai-selfie-prompt1.png" alt="Preview of Make 2 AI selfie"><span class="make-number">02</span><span class="make-title">AI Selfie &amp; Identity</span><span class="make-status">Make 2</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week03.md"><img class="make-thumb" src="makes/comic-preview/comic-only.png" alt="Six-panel comic about Jaylyn's skateboarding story"><span class="make-number">03</span><span class="make-title">Comic &amp; Storytelling</span><span class="make-status">Make 3</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week04.md"><img class="make-thumb" src="makes/speed_i_need_this_meme.gif" alt="Preview of Make 4 GIF"><span class="make-number">04</span><span class="make-title">GIF &amp; Remix Culture</span><span class="make-status">Make 4</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week05.md"><img class="make-thumb" src="makes/week05-voyant.png" alt="Preview of Make 5 Voyant analysis"><span class="make-number">05</span><span class="make-title">The Cask of Amontillado</span><span class="make-status">Make 5</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week06.md"><span class="make-thumb make-thumb-text">06</span><span class="make-number">06</span><span class="make-title">Mapping AI Infrastructures</span><span class="make-status">Make 6</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week07.md"><span class="make-thumb make-thumb-text">07</span><span class="make-number">07</span><span class="make-title">Mapping AI Worlds</span><span class="make-status">Make 7</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week08.md"><img class="make-thumb" src="makes/week08-network-map.png" alt="Preview of Make 8 network map"><span class="make-number">08</span><span class="make-title">Networks of Knowledge &amp; Power</span><span class="make-status">Network map</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week09.md"><img class="make-thumb" src="makes/image-series/first-result.png" alt="Preview of Make 8 image series"><span class="make-number">09</span><span class="make-title">Image Series &amp; Prompt Engineering</span><span class="make-status">Make 8</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week10.md"><span class="make-thumb make-thumb-text">10</span><span class="make-number">10</span><span class="make-title">Games &amp; Play</span><span class="make-status">Make 9</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week11.md"><span class="make-thumb make-thumb-text">10</span><span class="make-number">11</span><span class="make-title">AI &amp; Labor / Content Moderation Infographic</span><span class="make-status">Make 10</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week12.md"><span class="make-thumb make-thumb-text">11</span><span class="make-number">12</span><span class="make-title">AI &amp; Ecology / Infographic</span><span class="make-status">Make 11</span><span class="row-arrow" aria-hidden="true">↗</span></a>
-        <a class="make-row" href="markdown-viewer.html?file=makes/week13.md"><img class="make-thumb" src="makes/ai-presidency-news-post.png" alt="Preview of Make 12 AI presidency news post"><span class="make-number">13</span><span class="make-title">Futures of AI &amp; Humanity</span><span class="make-status">Make 12</span><span class="row-arrow" aria-hidden="true">↗</span></a>
+      <div class="exhibit-grid">
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week01.md">
+          <div class="exhibit-art"><img src="makes/previews/make01-atlas.svg" alt="Abstract map connecting people and places for Reading the Digital Humanities Atlas"><span class="exhibit-number">01</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 01 · Week 01</p><h3>Reading the Digital Humanities Atlas</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week02.md">
+          <div class="exhibit-art"><img src="makes/week02-ai-selfie-prompt1.png" alt="AI-generated portrait from the first prompt"><span class="exhibit-number">02</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 02 · Week 02</p><h3>A Selfie, Reimagined</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week03.md">
+          <div class="exhibit-art"><img src="makes/comic-preview/comic-only.png" alt="Six-panel comic about Jaylyn's skateboarding story"><span class="exhibit-number">03</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 03 · Week 03</p><h3>Six Panels, One Story</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week04.md">
+          <div class="exhibit-art"><img src="makes/previews/make04-meme-remix.svg" alt="Typographic cover with repeated frames and motion lines for Please Speed: The Meme Remix"><span class="exhibit-number">04</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 04 · Week 04</p><h3>Please Speed: The Meme Remix</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week05.md">
+          <div class="exhibit-art"><img src="makes/week05-voyant.png" alt="Voyant visualization with Gutenberg boilerplate among the frequent terms in the Cask of Amontillado corpus"><span class="exhibit-number">05</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 05 · Week 05</p><h3>Reading Poe Through Patterns</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week06.md">
+          <div class="exhibit-art"><img src="makes/previews/make06-infrastructure.svg" alt="Conceptual network linking minerals, data centers, and technology infrastructure"><span class="exhibit-number">06</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 06 · Week 06</p><h3>Where AI Lives: Infrastructure Maps</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week07.md">
+          <div class="exhibit-art"><img src="makes/previews/make07-ai-worlds.svg" alt="Abstract map of infrastructure locations and routes for Mapping AI Worlds"><span class="exhibit-number">07</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 07 · Week 07</p><h3>Mapping the AI World</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week08.md">
+          <div class="exhibit-art"><img src="makes/week08-network-map.png" alt="Social media platform network diagram"><span class="exhibit-number">08</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Week 08 · Network Mapping</p><h3>Tracing the Social Web</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week09.md">
+          <div class="exhibit-art"><img src="makes/image-series/first-result.png" alt="First image-series concept for a Spanish-learning travel channel"><span class="exhibit-number">09</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 08 · Week 09</p><h3>Learning Spanish, One Image at a Time</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week10.md">
+          <div class="exhibit-art"><img src="makes/previews/make09-three-floors.svg" alt="Three-level diagram representing the floors in the Spanish-learning Twine game Three Floors to Freedom"><span class="exhibit-number">10</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 09 · Week 10</p><h3>Playful Machines: AI and Game Design</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week11.md">
+          <div class="exhibit-art"><img src="makes/previews/content-moderation.png" alt="Content moderation infographic about platform review labor"><span class="exhibit-number">11</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 10 · Week 11</p><h3>Behind the Filter: Content Moderation and Labor</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week12.md">
+          <div class="exhibit-art"><img src="makes/week12-water-use.png" alt="Infographic showing Google's rising metered water deliveries in The Dalles from 2012 to 2024"><span class="exhibit-number">12</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 11 · Week 12</p><h3>The Material Footprint of AI</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+        <a class="exhibit-card" href="markdown-viewer.html?file=makes/week13.md">
+          <div class="exhibit-art"><img src="makes/ai-presidency-news-post.png" alt="Satirical AI presidency news post set in 2052"><span class="exhibit-number">13</span></div>
+          <div class="exhibit-caption"><p class="eyebrow">Make 12 · Week 13</p><h3>Imagining AI's Future</h3><span>View exhibit <b aria-hidden="true">↗</b></span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section ethics-section" id="ethics" aria-labelledby="ethics-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Methods &amp; accountability</p><h2 id="ethics-title">Ethics &amp; practice</h2></div>
+        <p class="section-note">How I use tools, document decisions, and think about their consequences.</p>
+      </div>
+      <div class="ethics-grid">
+        <a class="ethics-card" href="markdown-viewer.html?file=pages/how-i-use-ai.md"><span class="eyebrow">01 · Process</span><h3>How I Use AI</h3><p>Examples of AI assistance, human decisions, and verification.</p><span>Read statement ↗</span></a>
+        <a class="ethics-card" href="markdown-viewer.html?file=pages/sustainability.md"><span class="eyebrow">02 · Impact</span><h3>Sustainability &amp; Ethics</h3><p>Material costs, labor, environmental impact, and responsibility.</p><span>Read statement ↗</span></a>
+        <a class="ethics-card" href="pages/accessibility.html"><span class="eyebrow">03 · Access</span><h3>Accessibility</h3><p>Design choices that make the portfolio more usable.</p><span>Read statement ↗</span></a>
       </div>
     </section>
 

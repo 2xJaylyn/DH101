@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Where AI Lives: Infrastructure Maps</title>
+  <desc id="description">A conceptual network linking data centers, mineral extraction, and technology infrastructure.</desc>
+  <rect width="900" height="600" fill="#dfe4df"/>
+  <path d="M0 365 105 316l93 22 107-78 93 23 111-100 117 45 83-47 191 92v327H0Z" fill="#c6d1c8"/>
+  <path d="M0 424 117 385l108 29 123-63 117 24 98-71 130 40 104-50 103 41" fill="none" stroke="#f8faf6" stroke-width="3"/>
+  <g fill="none" stroke="#48645b" stroke-width="3">
+    <path d="M148 330 314 283 518 188 681 225 772 300"/>
+    <path d="M314 283 372 399 518 188"/>
+    <path d="M372 399 596 344 772 300"/>
+  </g>
+  <g fill="#344b44" stroke="#f8faf6" stroke-width="5">
+    <circle cx="148" cy="330" r="15"/><circle cx="314" cy="283" r="15"/>
+    <circle cx="372" cy="399" r="15"/><circle cx="518" cy="188" r="15"/>
+    <circle cx="596" cy="344" r="15"/><circle cx="681" cy="225" r="15"/>
+    <circle cx="772" cy="300" r="15"/>
+  </g>
+  <g fill="#344b44" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">
+    <text x="96" y="300">MINERALS</text><text x="451" y="155">DATA CENTERS</text>
+    <text x="655" y="197">NETWORKS</text>
+  </g>
+  <rect x="58" y="483" width="784" height="1" fill="#344b44" opacity=".45"/>
+  <text x="60" y="535" fill="#344b44" font-family="Georgia,serif" font-size="37">Where AI Lives</text>
+  <text x="60" y="565" fill="#48645b" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">MAPPING INFRASTRUCTURE &amp; ITS CONNECTIONS</text>
+</svg>

@@ -2,7 +2,7 @@
 
 ## The Artifact
 
-[Open my AI infrastructure map in Google My Maps](https://www.google.com/maps/d/edit?mid=1N86dIVbvMslqVm61TfQGK13KbQ3nxnY&usp=drive_link)
+[Open my AI infrastructure map in Google My Maps](https://www.google.com/maps/d/u/0/edit?mid=1N86dIVbvMslqVm61TfQGK13KbQ3nxnY&ll=6.331374560868419%2C-0.32269925000001365&z=3)
 
 ## Process Notes
 

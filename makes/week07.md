@@ -4,7 +4,7 @@
 
 [Download the Make 7 Word submission](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
 
-[Open my AI infrastructure map in Google My Maps](https://www.google.com/maps/d/edit?mid=1N86dIVbvMslqVm61TfQGK13KbQ3nxnY&usp=drive_link). You may need permission to view the map.
+[Open my Make 7 map in Kumu](https://embed.kumu.io/53de235701d4fda069e45a63bcb8612d#untitled-map).
 
 ## Research Documentation
 
@@ -43,5 +43,5 @@ ChatGPT suggestions served as leads rather than evidence. I checked possible loc
 ## Attribution
 
 - **Sources consulted:** Google Search and Google Maps; *OpenAI AI Data Centers (2026) | 10 Locations, 7.1 GW*; *Anthropic’s 15+ GW Data Center Build: Claude’s Compute, Campuses, and Chips*; and the AI Now Institute search results for “open ai data centers.”
-- **Map tool:** Google My Maps.
+- **Map tool:** Kumu.
 - **AI assistance:** I used ChatGPT to look for possible additional data center and mining locations. I checked its suggestions against the assignment list and Google Search.

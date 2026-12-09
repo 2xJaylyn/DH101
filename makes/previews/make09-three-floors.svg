@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Three Floors to Freedom</title>
+  <desc id="description">A three-level game structure representing the floors players move through in the Spanish-learning Twine game.</desc>
+  <rect width="900" height="600" fill="#282b2a"/>
+  <path d="M250 438h400M286 340h328M322 242h256" fill="none" stroke="#d3b184" stroke-width="10" stroke-linecap="round"/>
+  <path d="M300 438V205h300v233M338 340V267h224v73M376 242v-65h148v65" fill="none" stroke="#f7f1e7" stroke-width="4"/>
+  <g fill="#d3b184">
+    <circle cx="450" cy="389" r="10"/><circle cx="450" cy="291" r="10"/><circle cx="450" cy="211" r="10"/>
+  </g>
+  <path d="M450 419V316m0-47v-41" stroke="#d3b184" stroke-width="3" stroke-dasharray="6 7"/>
+  <text x="63" y="95" fill="#d3b184" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">MAKE 09 · INTERACTIVE FICTION</text>
+  <text x="63" y="520" fill="#f7f1e7" font-family="Georgia,serif" font-size="45">Three Floors to Freedom</text>
+  <text x="66" y="558" fill="#d3b184" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">A SPANISH-LEARNING TWINE GAME</text>
+</svg>

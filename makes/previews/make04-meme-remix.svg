@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Please Speed: The Meme Remix</title>
+  <desc id="description">A bold typographic cover with repeated frames suggesting a fast, escalating meme remix.</desc>
+  <rect width="900" height="600" fill="#292b28"/>
+  <g fill="none" stroke="#d3b184" stroke-width="2" opacity=".45">
+    <rect x="116" y="90" width="600" height="365" rx="8"/>
+    <rect x="142" y="112" width="600" height="365" rx="8"/>
+    <rect x="168" y="134" width="600" height="365" rx="8"/>
+  </g>
+  <path d="M70 450 830 190M70 486 830 226M70 522 830 262" stroke="#d3b184" stroke-width="3" opacity=".8"/>
+  <text x="183" y="249" fill="#f7f1e7" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="5">WEEK 04 · GIF &amp; REMIX CULTURE</text>
+  <text x="178" y="337" fill="#f7f1e7" font-family="Georgia,serif" font-size="72" font-weight="700">PLEASE SPEED</text>
+  <text x="185" y="390" fill="#d3b184" font-family="Arial,sans-serif" font-size="25" letter-spacing="2">A MEME, REFRAMED IN MOTION</text>
+  <circle cx="778" cy="118" r="11" fill="#d3b184"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Reading the Digital Humanities Atlas</title>
+  <desc id="description">An abstract map of connected places and correspondence routes.</desc>
+  <rect width="900" height="600" fill="#e9e3d6"/>
+  <path d="M0 158 120 102l91 38 86-47 104 30 55-31 86 41 82-20 100 48 94-20 82 44v395H0Z" fill="#d2c8b3"/>
+  <path d="M0 212 133 176l101 25 86-48 109 33 65-42 96 38 83-26 107 47 120-29" fill="none" stroke="#f8f5ec" stroke-width="3"/>
+  <g fill="none" stroke="#8a653d" stroke-width="2" opacity=".8">
+    <path d="M131 194Q305 82 488 174T771 220"/>
+    <path d="M198 364Q320 214 488 174T672 380"/>
+    <path d="M131 194Q196 330 198 364T432 432"/>
+    <path d="M488 174Q530 320 672 380T771 220"/>
+    <path d="M198 364Q340 500 548 454T771 220"/>
+  </g>
+  <g fill="#343a37" stroke="#f8f5ec" stroke-width="5">
+    <circle cx="131" cy="194" r="13"/><circle cx="198" cy="364" r="13"/>
+    <circle cx="488" cy="174" r="13"/><circle cx="672" cy="380" r="13"/>
+    <circle cx="771" cy="220" r="13"/><circle cx="548" cy="454" r="13"/>
+  </g>
+  <circle cx="488" cy="174" r="31" fill="none" stroke="#8a653d" stroke-width="2" opacity=".55"/>
+  <path d="M60 515h780" stroke="#343a37" stroke-width="1" opacity=".35"/>
+  <text x="64" y="472" fill="#343a37" font-family="Georgia,serif" font-size="17" letter-spacing="4">PLACES · PEOPLE · CORRESPONDENCE</text>
+  <text x="60" y="555" fill="#343a37" font-family="Georgia,serif" font-size="36">Reading the Digital Humanities Atlas</text>
+</svg>

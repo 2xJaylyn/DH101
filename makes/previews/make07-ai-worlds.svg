@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Mapping AI Worlds</title>
+  <desc id="description">An abstract map of linked infrastructure locations, with routes and markers representing uncertain and uneven visibility.</desc>
+  <rect width="900" height="600" fill="#e6dfd2"/>
+  <path d="m49 181 92-41 67 22 83-58 66 29 73-36 81 47 71-32 78 46 65-18 126 58-43 92-91 19-51 64-91-12-72 66-91-22-75 31-87-49-75 10-85-60-89 3-44-78Z" fill="#cfc4b0"/>
+  <g fill="none" stroke="#8a653d" stroke-width="2" stroke-dasharray="7 7">
+    <path d="M155 168Q317 92 477 145T745 189"/>
+    <path d="M155 168Q206 304 287 391T497 445"/>
+    <path d="M477 145Q479 289 635 326T745 189"/>
+    <path d="M287 391Q437 311 635 326"/>
+  </g>
+  <g fill="#4a514b" stroke="#f8f5ec" stroke-width="5">
+    <circle cx="155" cy="168" r="14"/><circle cx="287" cy="391" r="14"/>
+    <circle cx="477" cy="145" r="14"/><circle cx="497" cy="445" r="14"/>
+    <circle cx="635" cy="326" r="14"/><circle cx="745" cy="189" r="14"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#4a514b">
+    <text x="58" y="479" font-size="15" letter-spacing="4">LOCATION · EVIDENCE · VISIBILITY</text>
+    <text x="57" y="543" font-family="Georgia,serif" font-size="40">Mapping AI Worlds</text>
+    <text x="60" y="572" font-size="15" letter-spacing="3">WHAT CAN A MAP MAKE VISIBLE?</text>
+  </g>
+</svg>

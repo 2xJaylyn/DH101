@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" role="img" aria-labelledby="title description">
+  <title id="title">Where the Water Goes: Google data centers in The Dalles</title>
+  <desc id="description">An infographic showing Google’s metered water deliveries in The Dalles, Oregon: 104 million gallons in 2012, 383.9 million in 2023, and 434.4 million in 2024. The 2024 amount averages about 1.19 million gallons per day and was approximately one-third of city water use. Metered delivery does not reveal the amount consumed inside the facilities. The city sets water service and shortage rules; environmental groups have raised concerns about watershed impacts, while city officials say the reservoir expansion is not for Google.</desc>
+  <rect width="1200" height="940" fill="#f6f5f0"/>
+  <text x="70" y="58" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">MAKE 11 · TRACK B · AI &amp; ECOLOGY</text>
+  <text x="70" y="112" fill="#24251f" font-family="Georgia, serif" font-size="48" font-weight="700">Where the Water Goes</text>
+  <text x="72" y="146" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="20">Google data centers · The Dalles, Oregon · municipal meter deliveries</text>
+
+  <rect x="64" y="178" width="1072" height="154" rx="18" fill="#fffefa" stroke="#dfded6" stroke-width="2"/>
+  <text x="100" y="250" fill="#365f5b" font-family="Georgia, serif" font-size="70" font-weight="700">434.4M</text>
+  <text x="104" y="296" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">gallons delivered in 2024</text>
+  <line x1="615" y1="205" x2="615" y2="305" stroke="#dfded6" stroke-width="2"/>
+  <text x="660" y="240" fill="#24251f" font-family="Georgia, serif" font-size="34" font-weight="700">≈ 1.19M gal/day</text>
+  <text x="662" y="275" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="18">annual total ÷ 365 days</text>
+  <text x="662" y="304" fill="#8a653d" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">≈ one-third of city water use in 2024</text>
+
+  <rect x="64" y="356" width="668" height="360" rx="18" fill="#fffefa" stroke="#dfded6" stroke-width="2"/>
+  <text x="100" y="401" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Metered deliveries rose over time</text>
+  <text x="100" y="430" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="16">Millions of gallons per year · bars share a 0–500M scale</text>
+  <line x1="122" y1="642" x2="688" y2="642" stroke="#c9c2b6" stroke-width="2"/>
+  <line x1="122" y1="478" x2="688" y2="478" stroke="#e8e5de" stroke-width="1"/>
+  <line x1="122" y1="560" x2="688" y2="560" stroke="#e8e5de" stroke-width="1"/>
+  <text x="91" y="483" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="14">500</text>
+  <text x="91" y="565" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="14">250</text>
+  <text x="102" y="647" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="14">0</text>
+  <rect x="202" y="608" width="92" height="34" rx="8" fill="#9bb8ad"/>
+  <rect x="375" y="516" width="92" height="126" rx="8" fill="#668b7f"/>
+  <rect x="548" y="500" width="92" height="142" rx="8" fill="#365f5b"/>
+  <text x="248" y="594" text-anchor="middle" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">104M</text>
+  <text x="421" y="502" text-anchor="middle" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">383.9M</text>
+  <text x="594" y="486" text-anchor="middle" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">434.4M</text>
+  <text x="248" y="676" text-anchor="middle" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="17">2012</text>
+  <text x="421" y="676" text-anchor="middle" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="17">2023</text>
+  <text x="594" y="676" text-anchor="middle" fill="#696a62" font-family="Segoe UI, Arial, sans-serif" font-size="17">2024</text>
+
+  <rect x="756" y="356" width="380" height="360" rx="18" fill="#e9efeb" stroke="#d3ddd7" stroke-width="2"/>
+  <text x="790" y="401" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Who decides?</text>
+  <text x="790" y="447" fill="#365f5b" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">THE CITY</text>
+  <text x="790" y="476" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="17">
+    <tspan x="790" dy="0">Sets utility service and can restrict</tspan>
+    <tspan x="790" dy="24">industrial use during shortages.</tspan>
+  </text>
+  <text x="790" y="545" fill="#365f5b" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">GOOGLE</text>
+  <text x="790" y="574" fill="#24251f" font-family="Segoe UI, Arial, sans-serif" font-size="17">
+    <tspan x="790" dy="0">Pays city rates and funded about</tspan>
+    <tspan x="790" dy="24">$24.82M in public water and</tspan>
+    <tspan x="790" dy="24">wastewater projects.</tspan>
+  </text>
+  <text x="790" y="665" fill="#8a653d" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">
+    <tspan x="790" dy="0">Not unlimited water; subject to</tspan>
+    <tspan x="790" dy="22">the city’s shortage rules.</tspan>
+  </text>
+
+  <rect x="64" y="740" width="1072" height="144" rx="18" fill="#292b28"/>
+  <text x="100" y="785" fill="#d3b184" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1">READ THE NUMBER CAREFULLY</text>
+  <text x="100" y="821" fill="#fffefa" font-family="Segoe UI, Arial, sans-serif" font-size="18">
+    <tspan x="100" dy="0">City meters record deliveries, not the amount consumed inside facilities.</tspan>
+    <tspan x="100" dy="26">Dates do not always match calendar months; cooling use and seasonal source mix are not itemized.</tspan>
+  </text>
+  <text x="100" y="865" fill="#d3b184" font-family="Segoe UI, Arial, sans-serif" font-size="14">Sources: City of The Dalles meter records; OPB (2026). Figures are approximate where noted.</text>
+</svg>

@@ -1,0 +1,22 @@
+# Reflexión final: Tomar decisiones humanas en la era de la IA
+
+A lo largo de este portafolio, la IA aparece menos como un sustituto del juicio humano que como un participante en decisiones sobre evidencia, representación, trabajo y autoría. El trabajo ha mostrado que los sistemas generativos producen patrones: organizan el lenguaje, repiten imágenes familiares y convierten solicitudes inciertas en resultados que parecen completos. El juicio humano sigue siendo necesario para decidir qué significan esos patrones, qué detalles merecen verificarse y qué trabajo es visible o falta.
+
+El Trabajo 1 mostró esto mediante un proyecto que no utilizó IA en absoluto. La cartografía de The Republic of Letters utilizó investigación humana y decisiones de cartografía, ubicación, tamaño y color para organizar un argumento histórico. Esto demuestra que «hacer» en las humanidades digitales siempre ha implicado selección e interpretación. La participación de la IA modifica aún más el proceso, pero no elimina la responsabilidad humana de identificar las fuentes, verificar las afirmaciones y explicar las decisiones de diseño.
+
+El Trabajo 2 mostró que una mayor especificidad en la solicitud puede reducir la precisión. Una descripción más detallada del género, la edad, el tono de piel, el cabello y los ojos no simplemente corrigió el primer retrato; cambió múltiples rasgos faciales y redujo el parecido. Esto se conecta con el argumento de D'Ignazio y Klein en *Data Feminism* de que los datos y las interfaces codifican categorías y decisiones de diseño desiguales. Mi comparación de los dos retratos hizo visible el riesgo de tratar una imagen generada como una representación precisa o neutral.
+
+El Trabajo 5 comparó la lectura distante de Voyant con la interpretación que hizo ChatGPT de «The Cask of Amontillado» de Poe. Voyant pudo contar palabras repetidas, pero esos conteos se vieron afectados por los encabezados de Gutenberg y por palabras que no representaban los temas del cuento. ChatGPT pudo resumir y sugerir interpretaciones, pero sus afirmaciones exigían comprobación. La comparación mostró que ambas herramientas pueden revelar patrones mientras ocultan otros significados; ninguna reemplaza la lectura detallada ni el contexto humano.
+
+El Trabajo 7 y el proyecto de redes de la Semana 8 examinaron la visibilidad y el poder. Mis mapas de infraestructura y redes sociales seleccionaron qué nodos y relaciones mostrar. El principio de D'Ignazio y Klein de que los datos ausentes pueden ser tan importantes como los datos recopilados ayudó a explicar por qué las fuentes públicas hacen que los trabajadores y los lugares privados sean difíciles de ver. Una red no es, por tanto, un sistema completo, sino una visión seleccionada moldeada por el acceso y las decisiones.
+
+*Atlas of AI* de Kate Crawford, de manera similar, considera la IA como infraestructura material en lugar de inteligencia desincorporada. El Trabajo 10 y el Trabajo 11 relacionan ese argumento con la moderación de contenidos y los costos ambientales de la IA. Los moderadores humanos, el agua, la electricidad, los materiales raros, los centros de datos y el trabajo de fabricación sostienen sistemas que los usuarios suelen experimentar como software sencillo. El Trabajo 12 extendió esas inquietudes hacia un futuro satírico con una IA como presidenta, preguntando si la dependencia actual y la falta de confianza política podrían convertir a la IA de herramienta a modelo de liderazgo.
+
+Los trabajos del semestre no apuntan hacia una respuesta definitiva sobre qué hace a una persona humana. En cambio, sugieren que el significado humano proviene del juicio situado: elegir qué evidencia confiar, cómo representar a las personas, qué historias contar, qué revisar y cómo revelar la ayuda de la IA. La IA puede producir patrones y opciones rápidamente, pero las personas siguen siendo responsables del contexto, las limitaciones, las fuentes y las consecuencias del trabajo final.
+
+### Referencias de las lecturas del curso
+
+- D'Ignazio, Catherine y Lauren F. Klein. *Data Feminism*. MIT Press, 2020.
+- Crawford, Kate. *Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence*. Yale University Press, 2021.
+- Bender, Emily M., et al. «On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?» FAccT '21, 2021.
+- Materiales del curso sobre curaduría y creatividad, capítulo 7.

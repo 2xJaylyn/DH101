@@ -1,0 +1,6 @@
+> **Ayuda de Markdown:** Consulta [markdown-guide.md](../pages/markdown-guide.md) para obtener consejos de formato y una plantilla de reflexión.
+# Reflexión de la Semana 3
+
+La autenticidad se vuelve complicada cuando una identidad se representa mediante IA. En el cómic, el generador no creó mi experiencia sobre el monopatín, pero organizó esa experiencia en personajes, diálogos y convenciones visuales familiares. El acontecimiento, los detalles y la secuencia procedieron de mí; la IA interpretó el aspecto de esos detalles. Por tanto, la imagen final debe entenderse como una coconstrucción, no como una copia creada por una máquina ni como un documento completamente humano.
+
+La coconstrucción no elimina la responsabilidad de identificar las fuentes ni de preservar el significado personal. Yo proporcioné la historia y elegí los detalles que importaban, mientras que la IA pudo producir patrones genéricos o incorrectos. Revisar las imágenes y modificar la indicación ayudó a impedir que las convenciones visuales del sistema sustituyeran la perspectiva humana. Aquí, la autenticidad depende de una atribución honesta y de si la representación sigue vinculada de manera reconocible a la experiencia de su creador.

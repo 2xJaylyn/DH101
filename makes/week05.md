@@ -4,7 +4,7 @@
 
 This project explores Edgar Allan Poe's short story “The Cask of Amontillado” using Voyant Tools and ChatGPT.
 
-![Screenshot of a Voyant Tools analysis of The Cask of Amontillado, showing a word cloud, story text, word-frequency trends, and a summary of the corpus](week05-voyant.png)
+![Voyant screenshot with Gutenberg boilerplate among the frequent terms in the Cask of Amontillado corpus](week05-voyant.png)
 
 [Open the interactive Voyant Tools analysis of The Cask of Amontillado](https://voyant-tools.org/tool/Links/?query=gutenberg&query=work&query=works&corpus=f6cf116fc53e602d447aac45b926e703).
 

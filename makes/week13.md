@@ -8,8 +8,6 @@
 
 [Download the Make 12 Word submission](Make%2012%20-%20Jay.docx)
 
-[Open the Canva news-report design](https://canva.link/wdexxk11b20nrsc)
-
 ## Process Notes
 
 I used Canva and a news-report template to imagine a 2052 future in which AI systems have gained political influence. I used a fictional headline format to exaggerate present trends in AI dependence, election distrust, social conflict, and resource use.

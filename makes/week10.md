@@ -2,7 +2,9 @@
 
 ## The Artifact
 
-[Open the game design and AI statements PDF](game-design-and-ai-statements.pdf)
+[Play *Three Floors to Freedom*](three-floors-to-freedom.html)
+
+[Download the game-design and AI statements PDF](game-design-and-ai-statements.pdf)
 
 Eva submitted the Twine game on behalf of both contributors because Jaylyn's submission was not being accepted by the Canvas interface.
 

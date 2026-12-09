@@ -1,20 +1,431 @@
+const spanishText = {
+  "Jaylyn — Digital Humanities": "Jaylyn — Humanidades Digitales",
+  "Curriculum — Jaylyn": "Currículum — Jaylyn",
+  "Accessibility Statement — Jaylyn": "Declaración de accesibilidad — Jaylyn",
+  "Jaylyn's digital humanities portfolio: a gallery of digital projects, reflections, and research.": "Portafolio de humanidades digitales de Jaylyn: una galería de proyectos digitales, reflexiones e investigación.",
+  "Jaylyn's curriculum vitae and selected academic projects.": "Currículum y proyectos académicos seleccionados de Jaylyn.",
+  "Accessibility information for Jaylyn's DH 101 portfolio.": "Información de accesibilidad del portafolio de DH 101 de Jaylyn.",
+  "Main navigation": "Navegación principal",
+  "Page navigation": "Navegación de la página",
+  "Jaylyn, home": "Jaylyn, inicio",
+  "Back to top": "Volver al inicio",
+  "Projects": "Proyectos",
+  "About": "Acerca de mí",
+  "Curriculum": "Currículum",
+  "Ethics": "Ética",
+  "Access": "Accesibilidad",
+  "Language and reading settings": "Configuración de idioma y lectura",
+  "DH 101 · Fall 2026": "DH 101 · Otoño de 2026",
+  "Making meaning": "Crear significado",
+  "with": "con",
+  "digital things.": "herramientas digitales.",
+  "I’m Jaylyn. This is a growing collection of things I make, ideas I’m exploring, and what I’m learning along the way.": "Soy Jaylyn. Esta es una colección en crecimiento de mis creaciones, las ideas que exploro y lo que voy aprendiendo.",
+  "Explore my makes": "Explora mis proyectos",
+  "Semester portfolio": "Portafolio del semestre",
+  "Selected projects": "Proyectos seleccionados",
+  "Experiments, artifacts, and projects from DH 101.": "Experimentos, obras y proyectos de DH 101.",
+  "Featured make": "Proyecto destacado",
+  "An animated take on the “Please Speed, I need this” moment, made with my selfie.": "Una versión animada del momento “Please Speed, I need this”, creada con una selfie mía.",
+  "The collection": "La colección",
+  "Choose an exhibit to view the artifact or read my take.": "Elige un proyecto para ver la obra o leer mi reflexión.",
+  "Make 01 · Week 01": "Proyecto 01 · Semana 01",
+  "Make 02 · Week 02": "Proyecto 02 · Semana 02",
+  "Make 03 · Week 03": "Proyecto 03 · Semana 03",
+  "Make 04 · Week 04": "Proyecto 04 · Semana 04",
+  "Make 05 · Week 05": "Proyecto 05 · Semana 05",
+  "Make 06 · Week 06": "Proyecto 06 · Semana 06",
+  "Make 07 · Week 07": "Proyecto 07 · Semana 07",
+  "Week 08 · Network Mapping": "Semana 08 · Mapeo de redes",
+  "Week 04 · GIF & Remix Culture": "Semana 04 · GIF y cultura de la remezcla",
+  "Make 08 · Week 09": "Proyecto 08 · Semana 09",
+  "Make 09 · Week 10": "Proyecto 09 · Semana 10",
+  "Make 10 · Week 11": "Proyecto 10 · Semana 11",
+  "Make 11 · Week 12": "Proyecto 11 · Semana 12",
+  "Make 12 · Week 13": "Proyecto 12 · Semana 13",
+  "Reading the Digital Humanities Atlas": "Lectura del atlas de humanidades digitales",
+  "A Selfie, Reimagined": "Una selfie, reinventada",
+  "Six Panels, One Story": "Seis viñetas, una historia",
+  "Please Speed: The Meme Remix": "Please Speed: remezcla de un meme",
+  "Reading Poe Through Patterns": "Leer a Poe a través de patrones",
+  "Where AI Lives: Infrastructure Maps": "Dónde vive la IA: mapas de infraestructura",
+  "Mapping the AI World": "Mapear el mundo de la IA",
+  "Tracing the Social Web": "Trazando la red social",
+  "Learning Spanish, One Image at a Time": "Aprender español, una imagen a la vez",
+  "Playful Machines: AI and Game Design": "Máquinas lúdicas: IA y diseño de juegos",
+  "Behind the Filter: Content Moderation and Labor": "Detrás del filtro: moderación de contenido y trabajo",
+  "The Material Footprint of AI": "La huella material de la IA",
+  "Imagining AI's Future": "Imaginar el futuro de la IA",
+  "View exhibit": "Ver proyecto",
+  "Methods & accountability": "Métodos y responsabilidad",
+  "Ethics & practice": "Ética y práctica",
+  "How I use tools, document decisions, and think about their consequences.": "Cómo uso las herramientas, documento mis decisiones y reflexiono sobre sus consecuencias.",
+  "01 · Process": "01 · Proceso",
+  "How I Use AI": "Cómo uso la IA",
+  "Examples of AI assistance, human decisions, and verification.": "Ejemplos de asistencia de IA, decisiones humanas y verificación.",
+  "Read statement ↗": "Leer declaración ↗",
+  "02 · Impact": "02 · Impacto",
+  "Sustainability & Ethics": "Sostenibilidad y ética",
+  "Material costs, labor, environmental impact, and responsibility.": "Costos materiales, trabajo, impacto ambiental y responsabilidad.",
+  "03 · Access": "03 · Acceso",
+  "Accessibility": "Accesibilidad",
+  "Design choices that make the portfolio more usable.": "Decisiones de diseño que hacen que el portafolio sea más fácil de usar.",
+  "A little about me": "Un poco sobre mí",
+  "Curious by nature.": "La curiosidad me guía.",
+  "Learning by making.": "Aprendo creando.",
+  "I’m Jaylyn, a student in DH 101. I use this space to collect my class projects and document the questions, tools, and ideas that shape them.": "Soy Jaylyn, estudiante de DH 101. Uso este espacio para reunir mis proyectos de clase y documentar las preguntas, herramientas e ideas que los forman.",
+  "Read my final reflection": "Lee mi reflexión final",
+  "Made by Jaylyn · DH 101, Fall 2026": "Creado por Jaylyn · DH 101, otoño de 2026",
+  "Accessibility statement": "Declaración de accesibilidad",
+  "How I Use AI": "Cómo uso la IA",
+  "Sustainability & Ethics": "Sostenibilidad y ética",
+  "Back to top ↑": "Volver al inicio ↑",
+  "Curriculum<br>and selected work.": "Currículum<br>y trabajos seleccionados.",
+  "and selected work.": "y trabajos seleccionados.",
+  "Academic portfolio · 2026": "Portafolio académico · 2026",
+  "This page is reserved for my curriculum vitae. For now, it records my DH 101 projects without publishing personal details I have not chosen to share.": "Esta página está reservada para mi currículum. Por ahora, reúne mis proyectos de DH 101 sin publicar datos personales que no he elegido compartir.",
+  "Coursework": "Trabajo de curso",
+  "DH 101 · Fall 2026": "DH 101 · Otoño de 2026",
+  "Digital humanities projects exploring AI, identity, labor, infrastructure, narrative, networks, and ecological impact.": "Proyectos de humanidades digitales que exploran la IA, la identidad, el trabajo, la infraestructura, la narrativa, las redes y el impacto ecológico.",
+  "Browse selected projects": "Explorar proyectos seleccionados",
+  "Back to projects ↑": "Volver a los proyectos ↑",
+  "Make — Jaylyn": "Proyecto — Jaylyn",
+  "Loading project page…": "Cargando la página del proyecto…",
+  "Accessibility Statement": "Declaración de accesibilidad",
+  "This site was built by Jaylyn Hayward for DH 101 in Fall 2026. It is a public portfolio of class projects and reflections. The Projects section presents each Make as an exhibit, with separate tabs for the artifact and reflection.": "Jaylyn Hayward creó este sitio para DH 101 en otoño de 2026. Es un portafolio público de proyectos y reflexiones de clase. La sección Proyectos presenta cada trabajo como una exhibición, con pestañas separadas para la obra y la reflexión.",
+  "Accessibility features": "Funciones de accesibilidad",
+  "Project thumbnails and images have descriptive alternative text. The Week 4 animated meme's alt text describes its subject and movement.": "Las miniaturas y las imágenes de los proyectos tienen texto alternativo descriptivo. El texto alternativo del meme animado de la semana 4 describe su tema y movimiento.",
+  "The page uses headings and navigation landmarks to organize the content. Links describe their destinations rather than using phrases such as “click here.”": "La página usa encabezados y regiones de navegación para organizar el contenido. Los enlaces describen sus destinos en lugar de usar frases como «haz clic aquí».",
+  "Interactive elements can be reached by keyboard and show a visible focus outline. Project tabs support arrow-key navigation, and the theme switch is a labeled button whose state is announced to assistive technology.": "Se puede acceder a los elementos interactivos con el teclado y muestran un contorno de enfoque visible. Las pestañas de los proyectos admiten la navegación con las flechas, y el botón de tema tiene una etiqueta cuyo estado se comunica a las tecnologías de asistencia.",
+  "The site offers light and dark themes, and initially follows the device's preferred color scheme unless a theme has already been saved.": "El sitio ofrece temas claro y oscuro, y al principio sigue el esquema de color preferido del dispositivo, a menos que ya se haya guardado un tema.",
+  "The Access menu lets visitors switch the portfolio's interface and project pages between English and Spanish.": "El menú Accesibilidad permite cambiar entre inglés y español en la interfaz del portafolio y en las páginas de los proyectos.",
+  "Read-aloud controls use the browser's speech feature to read visible page text and image descriptions. Text inside some embedded external content may not be available; voices and languages depend on the visitor's device and browser.": "Los controles de lectura en voz alta usan la función de voz del navegador para leer el texto visible y las descripciones de las imágenes. Es posible que no se pueda acceder al texto de algunos contenidos externos incrustados; las voces y los idiomas dependen del dispositivo y del navegador del visitante.",
+  "Color contrast": "Contraste de color",
+  "I checked the site's text colors with the": "Revisé los colores del texto del sitio con el",
+  "WebAIM Contrast Checker": "comprobador de contraste de WebAIM",
+  ". These tested text/background combinations meet WCAG AA's 4.5:1 minimum for normal text:": ". Estas combinaciones de texto y fondo cumplen el mínimo de 4.5:1 de WCAG AA para texto normal:",
+  "WebAIM contrast check results": "Resultados de la comprobación de contraste de WebAIM",
+  "Theme and use": "Tema y uso",
+  "Text color": "Color del texto",
+  "Background color": "Color de fondo",
+  "Contrast": "Contraste",
+  "Light theme muted text": "Texto atenuado del tema claro",
+  "Light theme links": "Enlaces del tema claro",
+  "Dark theme muted text": "Texto atenuado del tema oscuro",
+  "Dark theme links": "Enlaces del tema oscuro",
+  "The theme button's border also meets WCAG's 3:1 contrast requirement for user interface components: 3.43:1 in light mode and 3.95:1 in dark mode.": "El borde del botón de tema también cumple el requisito de contraste 3:1 de WCAG para componentes de interfaz: 3.43:1 en el modo claro y 3.95:1 en el modo oscuro.",
+  "Ongoing work": "Trabajo continuo",
+  "This portfolio is still in progress, and accessibility is an ongoing part of adding and revising work. I will continue to provide alt text for new images and review the site as it grows.": "Este portafolio sigue en desarrollo, y la accesibilidad forma parte continua de la incorporación y revisión de trabajos. Seguiré añadiendo texto alternativo a las imágenes nuevas y revisando el sitio a medida que crezca.",
+  "Return to Jaylyn's DH 101 portfolio": "Volver al portafolio de DH 101 de Jaylyn",
+  "Light mode": "Modo claro",
+  "Dark mode": "Modo oscuro",
+  "Español": "English",
+  "Read aloud": "Leer en voz alta",
+  "Pause": "Pausar",
+  "Stop": "Detener",
+  "Switch to light mode": "Cambiar al modo claro",
+  "Switch to dark mode": "Cambiar al modo oscuro",
+  "Switch language to Spanish": "Cambiar el idioma a español",
+  "Switch language to English": "Cambiar el idioma a inglés",
+  "Read page aloud": "Leer esta página en voz alta",
+  "Pause reading": "Pausar la lectura",
+  "Resume reading": "Reanudar la lectura",
+  "Stop reading": "Detener la lectura",
+  "Reading page aloud.": "Leyendo la página en voz alta.",
+  "Reading paused.": "Lectura en pausa.",
+  "Reading resumed.": "Lectura reanudada.",
+  "Reading stopped.": "Lectura detenida.",
+  "Finished reading.": "Lectura finalizada.",
+  "There is no page text to read.": "No hay texto en la página para leer.",
+  "Read-aloud speech is not supported in this browser.": "Este navegador no admite lectura en voz alta.",
+  "The browser could not read this page aloud.": "El navegador no pudo leer esta página en voz alta.",
+  "Explore the text in Voyant": "Explora el texto en Voyant",
+  "Watch the Mapping the Republic of Letters introduction": "Mira la introducción a Mapping the Republic of Letters",
+  "The project website blocks framing, so this embedded project-introduction video is shown here. Use the original site link below to explore the project.": "El sitio del proyecto bloquea su inserción, así que aquí se muestra el video introductorio. Usa el enlace al sitio original que aparece abajo para explorar el proyecto.",
+  "Open Mapping the Republic of Letters": "Abrir Mapping the Republic of Letters",
+  "View the Make 2 AI selfie submission": "Ver la presentación del Proyecto 2 sobre la selfie con IA",
+  "The submitted PDF is available here, with the two generated portraits shown in the project text below.": "El PDF entregado está disponible aquí; los dos retratos generados aparecen en el texto del proyecto más abajo.",
+  "View the Make 3 comic submission": "Ver la presentación del cómic del Proyecto 3",
+  "Open the original comic PDF here, or use the comic preview in the project text below.": "Abre aquí el PDF original del cómic o consulta la vista previa más abajo.",
+  "Explore the Make 8 image series": "Explora la serie de imágenes del Proyecto 8",
+  "View the initial banner and three later style variations.": "Mira el banner inicial y tres variaciones de estilo posteriores.",
+  "Initial banner": "Banner inicial",
+  "Cartoon variation": "Variación estilo caricatura",
+  "Professional variation": "Variación profesional",
+  "Final stylized variation": "Variación estilizada final",
+  "Initial Spanish-learning and travel banner concept": "Concepto inicial del banner para aprender español y viajar",
+  "Cartoon-style variation of the Spanish-learning and travel banner": "Variación estilo caricatura del banner para aprender español y viajar",
+  "Professional-style variation of the Spanish-learning and travel banner": "Variación profesional del banner para aprender español y viajar",
+  "Final superhero-inspired variation of the Spanish-learning and travel banner": "Variación final del banner para aprender español y viajar, inspirada en superhéroes",
+  "View the Make 10 AI and labor infographic": "Ver la infografía sobre IA y trabajo del Proyecto 10",
+  "The submitted infographic PDF is embedded here, with a direct PDF link below as a fallback.": "El PDF entregado de la infografía está insertado aquí; más abajo hay un enlace directo como alternativa.",
+  "Open this document in a new tab": "Abrir este documento en una pestaña nueva",
+  "Open this project in a new tab": "Abrir este proyecto en una pestaña nueva",
+  "The saved Voyant view loads, but its results foreground Gutenberg boilerplate. The original interactive link remains available while I confirm a cleaned corpus.": "La vista guardada de Voyant se carga, pero sus resultados destacan el texto preliminar de Gutenberg. El enlace interactivo original sigue disponible mientras confirmo un corpus depurado.",
+  "Explore the AI infrastructure map": "Explora el mapa de infraestructura de IA",
+  "Pan and zoom the Google My Maps exhibit.": "Desplázate y acerca o aleja la exhibición de Google My Maps.",
+  "Explore the Make 7 map": "Explora el mapa del Proyecto 7",
+  "Move through the interactive Kumu map.": "Explora el mapa interactivo de Kumu.",
+  "Play Three Floors to Freedom": "Juega Three Floors to Freedom",
+  "Play the exported Twine game here, or open it in a separate tab.": "Juega aquí la versión exportada del juego Twine o ábrela en otra pestaña.",
+  "Open this interactive project in a new tab": "Abrir este proyecto interactivo en una pestaña nueva",
+  "The Make": "El proyecto",
+  "Your Take": "Tu reflexión",
+  "Project sections": "Secciones del proyecto",
+  "Make 01 · Week 01": "Proyecto 01 · Semana 01",
+  "Make 02 · Week 02": "Proyecto 02 · Semana 02",
+  "Make 03 · Week 03": "Proyecto 03 · Semana 03",
+  "Make 04 · Week 04": "Proyecto 04 · Semana 04",
+  "Make 05 · Week 05": "Proyecto 05 · Semana 05",
+  "Make 06 · Week 06": "Proyecto 06 · Semana 06",
+  "Make 07 · Week 07": "Proyecto 07 · Semana 07",
+  "Week 08 · Network Mapping": "Semana 08 · Mapeo de redes",
+  "Make 08 · Week 09": "Proyecto 08 · Semana 09",
+  "Make 09 · Week 10": "Proyecto 09 · Semana 10",
+  "Make 10 · Week 11": "Proyecto 10 · Semana 11",
+  "Make 11 · Week 12": "Proyecto 11 · Semana 12",
+  "Make 12 · Week 13": "Proyecto 12 · Semana 13",
+  "AI-generated portrait from the first prompt": "Retrato generado por IA a partir del primer prompt",
+  "Six-panel comic about Jaylyn's skateboarding story": "Cómic de seis viñetas sobre la historia de Jaylyn con el monopatín",
+  "Voyant visualization with Gutenberg boilerplate among the frequent terms in the Cask of Amontillado corpus": "Visualización de Voyant con texto preliminar de Gutenberg entre los términos frecuentes del corpus de El barril de amontillado",
+  "Social media platform network diagram": "Diagrama de la red de plataformas de redes sociales",
+  "First image-series concept for a Spanish-learning travel channel": "Primer concepto de la serie de imágenes para un canal de viajes para aprender español",
+  "Content moderation infographic about platform review labor": "Infografía sobre el trabajo de revisión en la moderación de contenido de plataformas",
+  "Satirical AI presidency news post set in 2052": "Publicación satírica de noticias sobre una presidencia de IA en 2052",
+  "Animated remix of the “Please Speed, I need this” meme, using my selfie with progressive zooms, laughter tremors, and dialogue subtitles": "Remezcla animada del meme «Please Speed, I need this», con mi selfie, acercamientos progresivos, temblores de risa y subtítulos de diálogo",
+  "Abstract map connecting people and places for Reading the Digital Humanities Atlas": "Mapa abstracto que conecta personas y lugares para Lectura del atlas de humanidades digitales",
+  "Typographic cover with repeated frames and motion lines for Please Speed: The Meme Remix": "Portada tipográfica con cuadros repetidos y líneas de movimiento para Please Speed: remezcla de un meme",
+  "Conceptual network linking minerals, data centers, and technology infrastructure": "Red conceptual que conecta minerales, centros de datos e infraestructura tecnológica",
+  "Abstract map of infrastructure locations and routes for Mapping AI Worlds": "Mapa abstracto de ubicaciones y rutas de infraestructura para Mapear el mundo de la IA",
+  "Three-level diagram representing the floors in the Spanish-learning Twine game Three Floors to Freedom": "Diagrama de tres niveles que representa los pisos del juego de Twine para aprender español Three Floors to Freedom",
+  "Infographic showing Google's rising metered water deliveries in The Dalles from 2012 to 2024": "Infografía que muestra el aumento del agua medida suministrada por Google en The Dalles entre 2012 y 2024"
+};
+
+const language = localStorage.getItem("language") === "es" ? "es" : "en";
+document.documentElement.lang = language;
+window.applyPortfolioLanguage = translateStaticContent;
+
 const themeToggle = document.querySelector(".theme-toggle");
 const themeLabel = document.querySelector(".theme-label");
 const themeIcon = document.querySelector(".theme-icon");
+const languageToggle = document.querySelector(".language-toggle");
+const readAloudToggle = document.querySelector(".read-aloud-toggle");
+const pauseToggle = document.querySelector(".speech-pause");
+const speechStop = document.querySelector(".speech-stop");
+const speechStatus = document.querySelector(".speech-status");
+let readingPaused = false;
+let speechRunId = 0;
+
+function textFor(english, spanish) {
+  return language === "es" ? spanish : english;
+}
+
+function translateStaticContent() {
+  if (language === "es") {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      const original = node.nodeValue;
+      const trimmed = original.trim();
+      const translated = spanishText[trimmed];
+      if (translated) {
+        const leading = original.match(/^\s*/)[0];
+        const trailing = original.match(/\s*$/)[0];
+        node.nodeValue = leading + translated + trailing;
+      }
+    }
+
+    document.querySelectorAll("[aria-label], [title], img[alt]").forEach(element => {
+      for (const attribute of ["aria-label", "title", "alt"]) {
+        const original = element.getAttribute(attribute);
+        if (original && spanishText[original]) {
+          element.setAttribute(attribute, spanishText[original]);
+        }
+      }
+    });
+
+    const description = document.querySelector('meta[name="description"]');
+    if (description && spanishText[description.content]) {
+      description.content = spanishText[description.content];
+    }
+    if (spanishText[document.title]) document.title = spanishText[document.title];
+  }
+}
+
+function updateSettingsLabels() {
+  if (languageToggle) {
+    const targetLanguage = language === "es" ? "en" : "es";
+    languageToggle.querySelector(".language-label").textContent = targetLanguage === "es" ? "Español" : "English";
+    languageToggle.setAttribute("aria-label", targetLanguage === "es" ? "Switch language to Spanish" : "Switch language to English");
+  }
+  if (readAloudToggle) {
+    readAloudToggle.textContent = textFor("Read aloud", "Leer en voz alta");
+    readAloudToggle.setAttribute("aria-label", textFor("Read page aloud", "Leer esta página en voz alta"));
+  }
+  if (pauseToggle) {
+    const label = readingPaused ? textFor("Resume reading", "Reanudar la lectura") : textFor("Pause reading", "Pausar la lectura");
+    pauseToggle.textContent = readingPaused ? textFor("Resume", "Reanudar") : textFor("Pause", "Pausar");
+    pauseToggle.setAttribute("aria-label", label);
+    pauseToggle.setAttribute("aria-pressed", String(readingPaused));
+  }
+  if (speechStop) {
+    speechStop.textContent = textFor("Stop", "Detener");
+    speechStop.setAttribute("aria-label", textFor("Stop reading", "Detener la lectura"));
+  }
+}
 
 function updateThemeToggle() {
+  if (!themeToggle || !themeLabel || !themeIcon) return;
   const isDark = document.documentElement.dataset.theme === "dark";
   themeToggle.setAttribute("aria-pressed", String(isDark));
-  themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
-  themeLabel.textContent = `${isDark ? "Light" : "Dark"} mode`;
+  themeToggle.setAttribute("aria-label", isDark
+    ? textFor("Switch to light mode", "Cambiar al modo claro")
+    : textFor("Switch to dark mode", "Cambiar al modo oscuro"));
+  themeLabel.textContent = isDark
+    ? textFor("Light mode", "Modo claro")
+    : textFor("Dark mode", "Modo oscuro");
   themeIcon.textContent = isDark ? "☼" : "◐";
 }
 
-updateThemeToggle();
+function setSpeechControls(active) {
+  pauseToggle.hidden = !active;
+  speechStop.hidden = !active;
+  if (!active) readingPaused = false;
+  updateSettingsLabels();
+}
 
-themeToggle.addEventListener("click", () => {
-  const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = nextTheme;
-  localStorage.setItem("theme", nextTheme);
-  updateThemeToggle();
-});
+function stopReading(showStatus) {
+  if (!("speechSynthesis" in window)) return;
+  speechRunId += 1;
+  window.speechSynthesis.cancel();
+  setSpeechControls(false);
+  if (showStatus) speechStatus.textContent = textFor("Reading stopped.", "Lectura detenida.");
+}
+
+function getReadablePageText(main) {
+  const imageDescriptions = [];
+  main.querySelectorAll("img[alt]").forEach(image => {
+    if (image.getClientRects().length && image.alt.trim()) imageDescriptions.push(image.alt.trim());
+  });
+  const pageText = [main.innerText, imageDescriptions.join(" ")]
+    .filter(Boolean)
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const segments = [{ text: pageText, language }];
+  let hasRestrictedFrame = false;
+  main.querySelectorAll("iframe").forEach(frame => {
+    if (!frame.getClientRects().length) return;
+    try {
+      const frameDocument = frame.contentDocument;
+      if (!frameDocument) {
+        hasRestrictedFrame = true;
+        return;
+      }
+      const frameBody = frameDocument.body;
+      if (frameBody && frameBody.innerText.trim()) {
+        const frameLanguage = frameDocument.documentElement.lang.toLowerCase().split("-")[0];
+        segments.push({
+          text: frameBody.innerText.replace(/\s+/g, " ").trim(),
+          language: ["en", "es"].includes(frameLanguage) ? frameLanguage : "en"
+        });
+      }
+    } catch (error) {
+      if (error.name !== "SecurityError") throw error;
+      hasRestrictedFrame = true;
+    }
+  });
+  return {
+    segments: segments.filter(segment => segment.text),
+    hasRestrictedFrame
+  };
+}
+
+translateStaticContent();
+updateThemeToggle();
+updateSettingsLabels();
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = nextTheme;
+    localStorage.setItem("theme", nextTheme);
+    updateThemeToggle();
+  });
+}
+
+if (languageToggle) {
+  languageToggle.addEventListener("click", () => {
+    localStorage.setItem("language", language === "es" ? "en" : "es");
+    window.location.reload();
+  });
+}
+
+if (readAloudToggle && pauseToggle && speechStop && speechStatus) {
+  if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+    readAloudToggle.disabled = true;
+    speechStatus.textContent = textFor(
+      "Read-aloud speech is not supported in this browser.",
+      "Este navegador no admite lectura en voz alta."
+    );
+  } else {
+    readAloudToggle.addEventListener("click", () => {
+      const main = document.querySelector("main");
+      const { segments, hasRestrictedFrame } = main
+        ? getReadablePageText(main)
+        : { segments: [], hasRestrictedFrame: false };
+      if (!segments.length) {
+        speechStatus.textContent = textFor("There is no page text to read.", "No hay texto en la página para leer.");
+        return;
+      }
+
+      stopReading(false);
+      const runId = speechRunId;
+      segments.forEach((segment, index) => {
+        const utterance = new SpeechSynthesisUtterance(segment.text);
+        utterance.lang = segment.language === "es" ? "es-ES" : "en-US";
+        const preferredVoice = window.speechSynthesis.getVoices()
+          .find(voice => voice.lang.toLowerCase().startsWith(segment.language));
+        if (preferredVoice) utterance.voice = preferredVoice;
+        utterance.onend = () => {
+          if (runId === speechRunId && index === segments.length - 1) {
+            setSpeechControls(false);
+            speechStatus.textContent = textFor("Finished reading.", "Lectura finalizada.");
+          }
+        };
+        utterance.onerror = event => {
+          if (runId !== speechRunId || event.error === "canceled" || event.error === "interrupted") return;
+          speechRunId += 1;
+          window.speechSynthesis.cancel();
+          setSpeechControls(false);
+          speechStatus.textContent = textFor(
+            "The browser could not read this page aloud.",
+            "El navegador no pudo leer esta página en voz alta."
+          );
+        };
+        window.speechSynthesis.speak(utterance);
+      });
+      setSpeechControls(true);
+      speechStatus.textContent = hasRestrictedFrame
+        ? textFor(
+          "Reading page aloud. Text inside some embedded external content may not be included.",
+          "Leyendo la página en voz alta. Es posible que no se incluya el texto de algunos contenidos externos incrustados."
+        )
+        : textFor("Reading page aloud.", "Leyendo la página en voz alta.");
+    });
+
+    pauseToggle.addEventListener("click", () => {
+      if (window.speechSynthesis.paused) {
+        window.speechSynthesis.resume();
+        readingPaused = false;
+        speechStatus.textContent = textFor("Reading resumed.", "Lectura reanudada.");
+      } else {
+        window.speechSynthesis.pause();
+        readingPaused = true;
+        speechStatus.textContent = textFor("Reading paused.", "Lectura en pausa.");
+      }
+      updateSettingsLabels();
+    });
+
+    speechStop.addEventListener("click", () => stopReading(true));
+  }
+}
