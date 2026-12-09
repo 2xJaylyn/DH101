@@ -31,7 +31,7 @@ The case is contested. Environmental groups raised concerns about a proposed res
 
 ### My AI use habits
 
-I use ChatGPT every day to make YouTube thumbnails for the channel I run. I do not track the number of generations or have a reliable model-specific estimate of their water use, so I cannot calculate a personal water footprint from this information.
+I use about three ChatGPT prompts in a typical week to work on YouTube thumbnails for the channel I run. This is an approximate activity count, not a water-use estimate; I do not have a reliable model-specific water-use figure for those prompts.
 
 ### What I am willing to change
 

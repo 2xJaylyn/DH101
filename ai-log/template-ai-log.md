@@ -14,5 +14,13 @@
 - **Tool used:** GitHub Copilot in VS Code.
 - **Task / prompt:** Develop a water-use visualization, assignment draft, and Sustainability & Ethics page using the Track B instructions and cited sources.
 - **What the AI contributed:** Researched and summarized public city records and OPB reporting, drafted the research documentation and artist statement, created an SVG visualization, and updated the local portfolio pages.
-- **What I supplied:** The Track B choice, my daily ChatGPT use for YouTube thumbnails, and my reflection that I want to reduce routine AI use while retaining useful assistance.
+- **What I supplied:** The Track B choice, an estimate of about three ChatGPT prompts in a typical week for YouTube thumbnail work, and my reflection that I want to reduce routine AI use while retaining useful assistance.
 - **Limitations and review:** No individual water-footprint estimate was invented. The visualization distinguishes metered deliveries from water consumed inside a facility. I must review the draft, claims, and personal reflection before submitting; nothing was submitted to Canvas.
+
+## Portfolio updates — 2026-12-09
+
+- **Tool used:** GitHub Copilot using VS Code and the Copilot SDK.
+- **Task:** Add user-provided education and contact details and selected coursework to the Curriculum page; update the AI-use estimate in the Make 11 and Sustainability pages; and embed the Canva view for Make 12.
+- **AI assistance:** Edited the HTML, JavaScript translations, and Markdown pages; added the Canva view embed and fallback link.
+- **What I supplied:** My education and contact details, an approximate count of about three ChatGPT prompts in a typical week for YouTube thumbnails, and the Canva share URL.
+- **Limitations:** No work experience, skills, or personal water-footprint figure were invented. The Canva view rendered in the signed-in preview, but anonymous access still needs checking.

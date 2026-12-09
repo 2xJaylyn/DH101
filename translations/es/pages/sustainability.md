@@ -31,7 +31,7 @@ El caso es controvertido. Los grupos ambientales expresaron preocupación por un
 
 ### Mis hábitos de uso de IA
 
-Uso ChatGPT todos los días para crear miniaturas de YouTube para el canal que tengo. No registro la cantidad de generaciones ni dispongo de una estimación fiable, específica del modelo, de su uso de agua, por lo que no puedo calcular una huella hídrica personal a partir de esta información.
+Uso aproximadamente tres indicaciones de ChatGPT en una semana típica para trabajar en miniaturas de YouTube para el canal que manejo. Este es un conteo aproximado de actividad, no una estimación del uso de agua; no dispongo de una cifra fiable de uso de agua específica del modelo para esas indicaciones.
 
 ### Qué me gustaría cambiar
 

@@ -16,7 +16,7 @@ The main difficulty was distinguishing delivery from consumption. Meter reading 
 
 Water infrastructure carries benefits and trade-offs. The city says Google pays industrial rates, funded about $24.82 million in public water and wastewater projects, and is subject to shortage rules. OPB reported concerns about a proposed reservoir expansion’s effects on the Dog River watershed and fish habitat; city and Google officials said the proposal was not for Google. OPB later documented one correction while maintaining its central reporting. I included the disagreement rather than presenting a disputed cause as settled.
 
-My visualization shows the meter trend, approximate city share, and data limits. It does not claim that every gallon was consumed by AI or that one ChatGPT request has a measured local water cost. A single site cannot represent every data center. No individual prompt estimate is established.
+My visualization shows the meter trend, approximate city share, and data limits. It does not claim that every gallon was consumed by AI or that one ChatGPT request has a measured local water cost. A single site cannot represent every data center. No individual water-footprint estimate is established.
 
 ## Data Sources
 
@@ -31,13 +31,13 @@ I chose water because digital tools can feel weightless while depending on local
 
 The uncertainty shapes my argument: meters show delivery, not internal use, and water sources shift seasonally. The city says Google pays its rates, funded public infrastructure, and can face shortage rules. Environmental groups worry about impacts to Dog River and fish, while city and Google officials say the reservoir proposal is not for Google. These facts call for transparent decisions, not a single-cause story.
 
-I use ChatGPT daily for my channel’s YouTube thumbnails. I cannot calculate my water footprint without a model-specific estimate and a count of generations. I would reduce AI use for routine tasks by thinking through questions before asking. I would not give up AI entirely because it helps my channel. I want to decide when its help is worthwhile and when to think for myself first.
+I use about three ChatGPT prompts in a typical week to work on my channel’s YouTube thumbnails. This is an activity estimate, not a water-footprint estimate; I do not have a reliable model-specific water-use figure for those prompts. I would reduce AI use for routine tasks by thinking through questions before asking. I would not give up AI entirely because it helps my channel. I want to decide when its help is worthwhile and when to think for myself first.
 
 AI can be more sustainable if companies report facility-level use, adopt efficient cooling, and account for local watersheds; governments must regulate allocation and include communities. Individual users can avoid unnecessary use, but personal restraint cannot control data-center siting or cooling. A sustainable future depends on both.
 
 ## Attribution & AI Use
 
 - **Tools:** Public city records, OPB reporting, and Kate Crawford’s *Atlas of AI* informed the research. GitHub Copilot assisted with source organization, drafting, and the coded visualization.
-- **Personal details:** I supplied the description of my daily ChatGPT use for YouTube thumbnails and my reflection about reducing routine use while retaining helpful uses.
+- **Personal details:** I supplied an estimate of about three ChatGPT prompts in a typical week for YouTube thumbnail work, along with my reflection about reducing routine use while retaining helpful uses.
 - **Human decisions:** I chose Track B and supplied my personal-use details and intended behavior changes. I remain responsible for reviewing and approving the draft before submission.
 - **Limitations:** No personal water-footprint estimate is claimed. The chart uses city-metered deliveries and does not equate them with water consumed by cooling.

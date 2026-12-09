@@ -16,7 +16,7 @@ La dificultad principal fue distinguir entrega de consumo. Las fechas de lectura
 
 La infraestructura hídrica conlleva beneficios y compromisos. La ciudad afirma que Google paga tarifas industriales, financió alrededor de 24.82 millones de dólares en proyectos públicos de agua y aguas residuales y está sujeto a normas de escasez. OPB informó sobre inquietudes relativas a los efectos de una ampliación propuesta de un embalse en la cuenca del río Dog y en el hábitat de peces; los funcionarios de la ciudad y de Google afirmaron que la propuesta no era para Google. OPB documentó posteriormente una corrección y mantuvo su informe central. Incluí el desacuerdo en lugar de presentar como resuelta una causa controvertida.
 
-Mi visualización muestra la tendencia de los medidores, la proporción aproximada respecto de la ciudad y los límites de los datos. No afirma que cada galón fuera consumido por IA ni que una sola solicitud a ChatGPT tenga un costo hídrico local medido. Un único sitio no puede representar todos los centros de datos. No se establece ninguna estimación individual de solicitudes.
+Mi visualización muestra la tendencia de los medidores, la proporción aproximada respecto de la ciudad y los límites de los datos. No afirma que cada galón fuera consumido por IA ni que una sola solicitud a ChatGPT tenga un costo hídrico local medido. Un único sitio no puede representar todos los centros de datos. No se establece una huella hídrica individual.
 
 ## Fuentes de datos
 
@@ -31,13 +31,13 @@ Elegí el agua porque las herramientas digitales pueden parecer ligeras pese a d
 
 La incertidumbre configura mi argumento: los medidores muestran entregas, no uso interno, y las fuentes de agua cambian según la estación. La ciudad afirma que Google paga sus tarifas, financió infraestructura pública y puede enfrentar normas de escasez. Los grupos ambientalistas muestran preocupación por los efectos sobre el río Dog y los peces, mientras que funcionarios de la ciudad y de Google afirman que la propuesta de embalse no es para Google. Estos hechos exigen decisiones transparentes, no una historia de causa única.
 
-Uso ChatGPT a diario para las miniaturas de YouTube de mi canal. No puedo calcular mi huella hídrica sin una estimación específica del modelo y un conteo de generaciones. Reduciría el uso de IA para tareas rutinarias reflexionando sobre las preguntas antes de formularlas. No renunciaría por completo a la IA, porque ayuda a mi canal. Quiero decidir cuándo su ayuda merece la pena y cuándo debo pensar por mi cuenta primero.
+Uso aproximadamente tres indicaciones de ChatGPT en una semana típica para trabajar en las miniaturas de YouTube de mi canal. Es una estimación de actividad, no de huella hídrica; no dispongo de una cifra fiable de uso de agua específica del modelo para esas indicaciones. Reduciría el uso de IA para tareas rutinarias reflexionando sobre las preguntas antes de formularlas. No renunciaría por completo a la IA, porque ayuda a mi canal. Quiero decidir cuándo su ayuda merece la pena y cuándo debo pensar por mi cuenta primero.
 
 La IA puede ser más sostenible si las empresas informan del uso a nivel de instalación, adoptan refrigeración eficiente y tienen en cuenta las cuencas hidrográficas locales; los gobiernos deben regular la asignación e incluir a las comunidades. Las personas usuarias individuales pueden evitar usos innecesarios, pero la moderación personal no puede controlar la ubicación de los centros de datos ni la refrigeración. Un futuro sostenible depende de ambas cosas.
 
 ## Atribución y uso de IA
 
 - **Herramientas:** Los registros públicos de la ciudad, los informes de OPB y *Atlas of AI* de Kate Crawford fundamentaron la investigación. GitHub Copilot ayudó con la organización de fuentes, la redacción y la visualización codificada.
-- **Detalles personales:** Proporcioné la descripción de mi uso diario de ChatGPT para miniaturas de YouTube y mi reflexión sobre reducir el uso rutinario conservando usos útiles.
+- **Detalles personales:** Proporcioné una estimación de aproximadamente tres indicaciones de ChatGPT en una semana típica para trabajar en miniaturas de YouTube, además de mi reflexión sobre reducir el uso rutinario conservando usos útiles.
 - **Decisiones humanas:** Elegí la Pista B y proporcioné los detalles de mi uso personal y los cambios de conducta previstos. Soy responsable de revisar y aprobar el borrador antes de presentarlo.
 - **Limitaciones:** No se afirma ninguna estimación personal de huella hídrica. El gráfico utiliza entregas medidas por los medidores municipales y no las equipara con el agua consumida por refrigeración.
