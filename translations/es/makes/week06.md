@@ -1,8 +1,10 @@
-# Semana 6 – Cartografía de las infraestructuras de IA
+# Semana 7 – Cartografía de las infraestructuras de IA
 
 ## El artefacto
 
 [Abrir mi mapa de infraestructura de IA en Google My Maps](https://www.google.com/maps/d/u/0/edit?mid=1N86dIVbvMslqVm61TfQGK13KbQ3nxnY&ll=6.331374560868419%2C-0.32269925000001365&z=3)
+
+[Descargar la presentación escrita del Trabajo 6, Semana 7](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
 
 ## Notas del proceso
 
@@ -42,6 +44,8 @@ El mapa conecta con el feminismo de datos al mostrar cómo el poder configura la
 Creo que una infraestructura compartida hace que algunas corporaciones y sus redes de suministro estén más conectadas de lo que sugieren sus competencias públicas. Sin embargo, separo las relaciones documentadas de los límites del mapa. El hecho de que no pudiera verificar sitios ocultos o propuestos no demuestra que se utilicen para controlar a la sociedad ni que determinadas empresas coordinen actividades secretas.
 
 Si un ejecutivo corporativo, un trabajador de una mina o un moderador de contenido con acceso a registros internos hubiera creado este mapa, podría mostrar muchos más lugares y exponer operaciones que las fuentes públicas no pueden verificar. Por tanto, el resultado estaría moldeado por quién tiene acceso al conocimiento.
+
+La cartografía también muestra quién puede acceder fácilmente a información sobre la infraestructura de IA y quién no. Las páginas públicas de las empresas, los mapas y los resultados de búsqueda hacen visibles algunas ubicaciones, mientras que los trabajadores, las instalaciones en construcción, las direcciones privadas y las operaciones en el extranjero siguen siendo difíciles de localizar. Un mapa centrado en el acceso público verificado puede revelar sistemas poderosos y, al mismo tiempo, exponer las brechas en la evidencia disponible para el público.
 
 ## Reflexión
 

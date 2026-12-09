@@ -1,10 +1,10 @@
-# Week 7 – Mapping AI Worlds
+# Supplemental Week 7 Notes – AI Infrastructure
+
+The Make 6 AI infrastructure map and its written submission are presented in the [Make 6 · Week 7 exhibit](week06.md).
 
 ## The Artifact
 
-[Download the Make 7 Word submission](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
-
-[Open my Make 7 map in Kumu](https://embed.kumu.io/53de235701d4fda069e45a63bcb8612d#untitled-map).
+[Download the Make 6 Week 7 Word submission](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
 
 ## Research Documentation
 
@@ -43,5 +43,5 @@ ChatGPT suggestions served as leads rather than evidence. I checked possible loc
 ## Attribution
 
 - **Sources consulted:** Google Search and Google Maps; *OpenAI AI Data Centers (2026) | 10 Locations, 7.1 GW*; *Anthropic’s 15+ GW Data Center Build: Claude’s Compute, Campuses, and Chips*; and the AI Now Institute search results for “open ai data centers.”
-- **Map tool:** Kumu.
+- **Map tool:** Google My Maps.
 - **AI assistance:** I used ChatGPT to look for possible additional data center and mining locations. I checked its suggestions against the assignment list and Google Search.

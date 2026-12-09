@@ -1,4 +1,4 @@
-# Semana 3 – Cómic y narración
+# Semana 4 – Cómic y narración
 
 **Nombre:** Jaylyn
 

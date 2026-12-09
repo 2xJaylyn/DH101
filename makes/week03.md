@@ -1,4 +1,4 @@
-# Week 3 – Comic & Storytelling
+# Week 4 – Comic & Storytelling
 
 **Name:** Jaylyn
 

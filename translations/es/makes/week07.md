@@ -1,10 +1,10 @@
-# Semana 7 – Cartografía de mundos de IA
+# Notas complementarias de la Semana 7 – Infraestructura de IA
+
+El mapa de infraestructura de IA del Trabajo 6 y su presentación escrita están en el [proyecto del Trabajo 6 · Semana 7](week06.md).
 
 ## El artefacto
 
-[Descargar la presentación en Word del Trabajo 7](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
-
-[Abrir mi mapa del Trabajo 7 en Kumu](https://embed.kumu.io/53de235701d4fda069e45a63bcb8612d#untitled-map).
+[Descargar la presentación en Word del Trabajo 6, Semana 7](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
 
 ## Documentación de la investigación
 
@@ -43,5 +43,5 @@ Las sugerencias de ChatGPT sirvieron como pistas y no como evidencia. Comprobé 
 ## Atribución
 
 - **Fuentes consultadas:** Google Search y Google Maps; *OpenAI AI Data Centers (2026) | 10 Locations, 7.1 GW*; *Anthropic’s 15+ GW Data Center Build: Claude's Compute, Campuses, and Chips*; y los resultados de búsqueda del AI Now Institute para «open ai data centers».
-- **Herramienta de mapas:** Kumu.
+- **Herramienta de mapas:** Google My Maps.
 - **Asistencia de IA:** Utilicé ChatGPT para buscar posibles ubicaciones adicionales de centros de datos y minería. Comprobé sus sugerencias frente a la lista de la tarea y Google Search.

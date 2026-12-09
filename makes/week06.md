@@ -1,8 +1,10 @@
-# Week 6 – Mapping AI Infrastructures
+# Week 7 – Mapping AI Infrastructures
 
 ## The Artifact
 
 [Open my AI infrastructure map in Google My Maps](https://www.google.com/maps/d/u/0/edit?mid=1N86dIVbvMslqVm61TfQGK13KbQ3nxnY&ll=6.331374560868419%2C-0.32269925000001365&z=3)
+
+[Download the Make 6 Week 7 written submission](Jaylyn%20Hayward%20-%20Mapping%20Humanities%20Week%207.docx)
 
 ## Process Notes
 
@@ -42,6 +44,8 @@ The map connects to Data Feminism by showing how power shapes visibility. Public
 I believe shared infrastructure makes some corporations and their supply networks more connected than their public competition suggests. However, I separate documented relationships from the limits of the map. The fact that I could not verify hidden or proposed sites does not prove that they are used to control society or that particular companies coordinate secretly.
 
 If a corporate executive, mine worker, or content moderator with access to internal records created this map, it could show substantially more locations and expose operations that public sources cannot verify. The result would therefore be shaped by who has access to knowledge.
+
+Mapping also shows who can and cannot easily access information about AI infrastructure. Public company pages, maps, and search results make some locations visible, while workers, under-construction facilities, private addresses, and overseas operations remain difficult to locate. A map centered on verified public access can reveal powerful systems while also exposing gaps in the evidence available to the public.
 
 ## Reflection
 

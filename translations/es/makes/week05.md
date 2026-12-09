@@ -1,4 +1,4 @@
-# Semana 5 – Texto y lectura distante
+# Semana 6 – Texto y lectura distante
 
 ## El artefacto
 

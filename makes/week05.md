@@ -1,4 +1,4 @@
-# Week 5 – Text & Distant Reading
+# Week 6 – Text & Distant Reading
 
 ## The Artifact
 

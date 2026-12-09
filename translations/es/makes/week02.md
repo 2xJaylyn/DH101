@@ -1,4 +1,4 @@
-# Semana 2 – Autorretrato con IA e identidad
+# Semana 3 – Autorretrato con IA e identidad
 
 ## El artefacto
 
