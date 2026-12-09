@@ -13,20 +13,32 @@ const spanishText = {
   "About": "Acerca de mí",
   "Curriculum": "Currículum",
   "Ethics": "Ética",
-  "Access": "Accesibilidad",
   "Language and reading settings": "Configuración de idioma y lectura",
   "DH 101 · Fall 2026": "DH 101 · Otoño de 2026",
-  "Making meaning": "Crear significado",
-  "with": "con",
-  "digital things.": "herramientas digitales.",
-  "I’m Jaylyn. This is a growing collection of things I make, ideas I’m exploring, and what I’m learning along the way.": "Soy Jaylyn. Esta es una colección en crecimiento de mis creaciones, las ideas que exploro y lo que voy aprendiendo.",
-  "Explore my makes": "Explora mis proyectos",
+  "Digital Humanities": "Humanidades Digitales",
+  "in practice.": "en la práctica.",
+  "I'm Jaylyn Hayward, a DH 101 student. My projects explore AI through research, mapping, and interactive media. I built this portfolio in VS Code while developing my skills in web design and AI-assisted coding.": "Soy Jaylyn Hayward, estudiante de DH 101. Mis proyectos exploran la IA mediante investigación, mapeo y medios interactivos. Creé este portafolio en VS Code mientras desarrollaba mis habilidades de diseño web y programación asistida por IA.",
+  "View selected projects": "Ver proyectos seleccionados",
   "Semester portfolio": "Portafolio del semestre",
+  "Portfolio overview": "Resumen del portafolio",
+  "projects": "proyectos",
+  "in this portfolio": "en este portafolio",
+  "13 course weeks": "13 semanas del curso",
+  "3 supporting resources": "3 recursos complementarios",
+  "Browse projects": "Ver proyectos",
+  "View the 12 DH 101 projects": "Ver los 12 proyectos de DH 101",
   "Selected projects": "Proyectos seleccionados",
-  "Experiments, artifacts, and projects from DH 101.": "Experimentos, obras y proyectos de DH 101.",
-  "Featured make": "Proyecto destacado",
+  "Selected coursework and digital projects from DH 101.": "Trabajos seleccionados y proyectos digitales de DH 101.",
+  "Featured project": "Proyecto destacado",
   "An animated take on the “Please Speed, I need this” moment, made with my selfie.": "Una versión animada del momento “Please Speed, I need this”, creada con una selfie mía.",
-  "The collection": "La colección",
+  "Filter projects by course week": "Filtrar proyectos por semana del curso",
+  "All projects": "Todos los proyectos",
+  "Weeks 1–4": "Semanas 1–4",
+  "Weeks 5–8": "Semanas 5–8",
+  "Weeks 9–13": "Semanas 9–13",
+  "Showing all 12 projects.": "Se muestran los 12 proyectos.",
+  "Project directory": "Directorio de proyectos",
+  "Filter by course week, then select a project to view its artifact and reflection.": "Filtra por semana del curso y selecciona un proyecto para consultar su obra y reflexión.",
   "Choose an exhibit to view the artifact or read my take.": "Elige un proyecto para ver la obra o leer mi reflexión.",
   "Make 01 · Week 01": "Proyecto 01 · Semana 01",
   "Make 02 · Week 03": "Proyecto 02 · Semana 03",
@@ -54,7 +66,7 @@ const spanishText = {
   "Behind the Filter: Content Moderation and Labor": "Detrás del filtro: moderación de contenido y trabajo",
   "The Material Footprint of AI": "La huella material de la IA",
   "Imagining AI's Future": "Imaginar el futuro de la IA",
-  "View exhibit": "Ver proyecto",
+  "View project": "Ver proyecto",
   "Methods & accountability": "Métodos y responsabilidad",
   "Ethics & practice": "Ética y práctica",
   "How I use tools, document decisions, and think about their consequences.": "Cómo uso las herramientas, documento mis decisiones y reflexiono sobre sus consecuencias.",
@@ -68,12 +80,13 @@ const spanishText = {
   "03 · Access": "03 · Acceso",
   "Accessibility": "Accesibilidad",
   "Design choices that make the portfolio more usable.": "Decisiones de diseño que hacen que el portafolio sea más fácil de usar.",
-  "A little about me": "Un poco sobre mí",
-  "Curious by nature.": "La curiosidad me guía.",
-  "Learning by making.": "Aprendo creando.",
+  "About this portfolio": "Acerca de este portafolio",
+  "Research, design,": "Investigación, diseño",
+  "and digital practice.": "y práctica digital.",
+  "This portfolio brings together DH 101 projects on AI, digital culture, and critical making. Each project pairs a digital artifact with the methods and reflections behind it.": "Este portafolio reúne proyectos de DH 101 sobre IA, cultura digital y creación crítica. Cada proyecto combina un artefacto digital con los métodos y reflexiones que lo sustentan.",
   "I’m Jaylyn, a student in DH 101. I use this space to collect my class projects and document the questions, tools, and ideas that shape them.": "Soy Jaylyn, estudiante de DH 101. Uso este espacio para reunir mis proyectos de clase y documentar las preguntas, herramientas e ideas que los forman.",
   "Read my final reflection": "Lee mi reflexión final",
-  "Made by Jaylyn · DH 101, Fall 2026": "Creado por Jaylyn · DH 101, otoño de 2026",
+  "Portfolio by Jaylyn Hayward · DH 101, Fall 2026": "Portafolio de Jaylyn Hayward · DH 101, otoño de 2026",
   "Accessibility statement": "Declaración de accesibilidad",
   "How I Use AI": "Cómo uso la IA",
   "Sustainability & Ethics": "Sostenibilidad y ética",
@@ -124,7 +137,7 @@ const spanishText = {
   "The page uses headings and navigation landmarks to organize the content. Links describe their destinations rather than using phrases such as “click here.”": "La página usa encabezados y regiones de navegación para organizar el contenido. Los enlaces describen sus destinos en lugar de usar frases como «haz clic aquí».",
   "Interactive elements can be reached by keyboard and show a visible focus outline. Project tabs support arrow-key navigation, and the theme switch is a labeled button whose state is announced to assistive technology.": "Se puede acceder a los elementos interactivos con el teclado y muestran un contorno de enfoque visible. Las pestañas de los proyectos admiten la navegación con las flechas, y el botón de tema tiene una etiqueta cuyo estado se comunica a las tecnologías de asistencia.",
   "The site offers light and dark themes, and initially follows the device's preferred color scheme unless a theme has already been saved.": "El sitio ofrece temas claro y oscuro, y al principio sigue el esquema de color preferido del dispositivo, a menos que ya se haya guardado un tema.",
-  "The Access menu lets visitors switch the portfolio's interface and project pages between English and Spanish.": "El menú Accesibilidad permite cambiar entre inglés y español en la interfaz del portafolio y en las páginas de los proyectos.",
+  "The Read aloud menu also lets visitors switch the portfolio interface and project pages between English and Spanish.": "El menú «Leer en voz alta» también permite cambiar entre inglés y español en la interfaz del portafolio y en las páginas de los proyectos.",
   "Read-aloud controls use the browser's speech feature to read visible page text and image descriptions. Text inside some embedded external content may not be available; voices and languages depend on the visitor's device and browser.": "Los controles de lectura en voz alta usan la función de voz del navegador para leer el texto visible y las descripciones de las imágenes. Es posible que no se pueda acceder al texto de algunos contenidos externos incrustados; las voces y los idiomas dependen del dispositivo y del navegador del visitante.",
   "Color contrast": "Contraste de color",
   "I checked the site's text colors with the": "Revisé los colores del texto del sitio con el",
@@ -147,6 +160,7 @@ const spanishText = {
   "Dark mode": "Modo oscuro",
   "Español": "English",
   "Read aloud": "Leer en voz alta",
+  "Read this page aloud": "Leer esta página en voz alta",
   "Pause": "Pausar",
   "Stop": "Detener",
   "Switch to light mode": "Cambiar al modo claro",
@@ -238,6 +252,10 @@ const readAloudToggle = document.querySelector(".read-aloud-toggle");
 const pauseToggle = document.querySelector(".speech-pause");
 const speechStop = document.querySelector(".speech-stop");
 const speechStatus = document.querySelector(".speech-status");
+const projectFilterGroup = document.querySelector(".project-filters");
+const projectFilters = [...document.querySelectorAll("[data-project-filter]")];
+const exhibitCards = [...document.querySelectorAll(".exhibit-card[data-course-week]")];
+const filterStatus = document.querySelector(".filter-status");
 let readingPaused = false;
 let speechRunId = 0;
 
@@ -284,7 +302,7 @@ function updateSettingsLabels() {
     languageToggle.setAttribute("aria-label", targetLanguage === "es" ? "Switch language to Spanish" : "Switch language to English");
   }
   if (readAloudToggle) {
-    readAloudToggle.textContent = textFor("Read aloud", "Leer en voz alta");
+    readAloudToggle.textContent = textFor("Read this page aloud", "Leer esta página en voz alta");
     readAloudToggle.setAttribute("aria-label", textFor("Read page aloud", "Leer esta página en voz alta"));
   }
   if (pauseToggle) {
@@ -369,6 +387,44 @@ function getReadablePageText(main) {
 translateStaticContent();
 updateThemeToggle();
 updateSettingsLabels();
+
+if (projectFilterGroup && projectFilters.length && exhibitCards.length && filterStatus) {
+  const cardsForFilter = filter => {
+    if (filter === "all") return exhibitCards;
+    const [startWeek, endWeek] = filter.split("-").map(Number);
+    return exhibitCards.filter(card => {
+      const courseWeek = Number(card.dataset.courseWeek);
+      return courseWeek >= startWeek && courseWeek <= endWeek;
+    });
+  };
+
+  const setFilterStatus = filter => {
+    const count = cardsForFilter(filter).length;
+    filterStatus.textContent = language === "es"
+      ? filter === "all" ? `Se muestran los ${count} proyectos.` : `Se muestran ${count} proyectos.`
+      : filter === "all" ? `Showing all ${count} projects.` : `Showing ${count} projects.`;
+  };
+
+  projectFilters.forEach(button => {
+    const count = cardsForFilter(button.dataset.projectFilter).length;
+    const countLabel = button.querySelector(".filter-count");
+    if (countLabel) countLabel.textContent = String(count);
+
+    button.addEventListener("click", () => {
+      const visibleCards = new Set(cardsForFilter(button.dataset.projectFilter));
+      exhibitCards.forEach(card => {
+        card.hidden = !visibleCards.has(card);
+      });
+      projectFilters.forEach(filterButton => {
+        filterButton.setAttribute("aria-pressed", String(filterButton === button));
+      });
+      setFilterStatus(button.dataset.projectFilter);
+    });
+  });
+
+  setFilterStatus("all");
+  projectFilterGroup.hidden = false;
+}
 
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {

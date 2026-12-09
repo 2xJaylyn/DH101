@@ -170,6 +170,20 @@ function inlineMarkdown(value) {
   return output;
 }
 
+function resolveProjectPath(base, target) {
+  const segments = [];
+  for (const segment of `${base}${target}`.split("/")) {
+    if (!segment || segment === ".") continue;
+    if (segment === "..") {
+      if (!segments.length) return null;
+      segments.pop();
+    } else {
+      segments.push(segment);
+    }
+  }
+  return segments.join("/");
+}
+
 function renderMarkdown(markdown) {
   const lines = markdown.replace(/\r/g, "").split("\n");
   let html = "";
@@ -240,7 +254,12 @@ function renderMarkdown(markdown) {
     const href = link.getAttribute("href");
     if (!href || /^(?:https?:|mailto:|#)/.test(href)) return;
     if (/\.md(?:[#?]|$)/i.test(href)) {
-      link.setAttribute("href", "markdown-viewer.html?file=" + encodeURIComponent(base + href));
+      const target = resolveProjectPath(base, href);
+      if (!target || !/^([a-z0-9-]+\/)*[a-z0-9._-]+\.md$/i.test(target)) {
+        link.removeAttribute("href");
+        return;
+      }
+      link.setAttribute("href", "markdown-viewer.html?file=" + encodeURIComponent(target));
     } else {
       link.setAttribute("href", base + href);
       if (/\.pdf(?:[#?]|$)/i.test(href)) {

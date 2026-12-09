@@ -24,3 +24,10 @@
 - **AI assistance:** Edited the HTML, JavaScript translations, and Markdown pages; added the Canva view embed and fallback link.
 - **What I supplied:** My education and contact details, an approximate count of about three ChatGPT prompts in a typical week for YouTube thumbnails, and the Canva share URL.
 - **Limitations:** No work experience, skills, or personal water-footprint figure were invented. The Canva view rendered in the signed-in preview, but anonymous access still needs checking.
+
+## AI use log link repair — 2026-12-09
+
+- **Tool used:** GitHub Copilot in VS Code.
+- **Task:** Fix the Markdown viewer's handling of project-relative Markdown links so the AI use log links in the English and Spanish How I Use AI pages open correctly.
+- **AI assistance:** Updated path normalization in `markdown-viewer.js`, translated this log for Spanish, and tested both routes.
+- **Scope:** No project or Make content was changed for this repair.
