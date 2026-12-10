@@ -75,12 +75,12 @@ button {
 }
 
 .wordmark {
-  font-size: 1.45rem;
-  font-weight: 750;
-  letter-spacing: -0.08em;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
 }
 
-.wordmark span,
 .cv-mark span {
   color: var(--accent);
 }
@@ -91,6 +91,12 @@ button {
   gap: 34px;
   font-size: 0.88rem;
   color: var(--muted);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .site-nav > a,
@@ -124,7 +130,8 @@ button {
 }
 
 .settings-summary,
-.settings-panel button {
+.settings-panel button,
+.header-controls > .language-toggle {
   min-height: 38px;
   padding: 0 11px;
   border: 1px solid var(--control-border);
@@ -144,6 +151,13 @@ button {
 .settings-summary {
   border-color: var(--accent);
   background: var(--accent-soft);
+}
+
+.header-controls > .language-toggle {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  white-space: nowrap;
+  transition: border-color 150ms ease, background-color 150ms ease;
 }
 
 .settings-summary::after {
@@ -173,7 +187,8 @@ button {
 }
 
 .settings-panel button:hover:not(:disabled),
-.settings-summary:hover {
+.settings-summary:hover,
+.header-controls > .language-toggle:hover {
   border-color: var(--accent);
 }
 
@@ -597,30 +612,29 @@ h2 {
   overflow: hidden;
   place-items: center;
   background: #dcebf0;
-  isolation: isolate;
 }
 
 .exhibit-art > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: grayscale(1) contrast(1.06);
   transition: transform 250ms ease;
 }
 
-.exhibit-art::after {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background: linear-gradient(135deg, #16324f 0%, #176b87 58%, #75c6d0 100%);
-  content: "";
-  mix-blend-mode: color;
-  opacity: 0.88;
-  pointer-events: none;
+.exhibit-art--contain {
+  background: var(--surface);
+}
+
+.exhibit-art--contain > img {
+  object-fit: contain;
 }
 
 .exhibit-card:hover .exhibit-art > img {
   transform: scale(1.035);
+}
+
+.exhibit-card:hover .exhibit-art--contain > img {
+  transform: none;
 }
 
 .exhibit-art-type {
@@ -647,7 +661,6 @@ h2 {
 
 .exhibit-number {
   position: absolute;
-  z-index: 2;
   top: 12px;
   left: 12px;
   display: grid;
@@ -1121,10 +1134,6 @@ h2 {
   margin: 0;
 }
 
-.site-footer .wordmark {
-  color: var(--text);
-}
-
 .back-top {
   color: var(--muted);
 }
@@ -1205,11 +1214,22 @@ h2 {
 
   .site-header {
     min-height: 72px;
+    flex-wrap: wrap;
+    row-gap: 8px;
   }
 
   .site-nav {
+    order: 2;
+    flex: 1 1 100%;
+    justify-content: space-between;
     gap: 8px;
     font-size: 0.7rem;
+  }
+
+  .header-controls {
+    order: 1;
+    gap: 6px;
+    margin-left: auto;
   }
 
   .theme-toggle {
@@ -1230,6 +1250,12 @@ h2 {
   .settings-summary {
     min-height: 40px;
     padding-inline: 8px;
+  }
+
+  .header-controls > .language-toggle {
+    min-height: 40px;
+    padding-inline: 8px;
+    font-size: 0.68rem;
   }
 
   .hero,
@@ -1370,6 +1396,28 @@ h2 {
 
   .ethics-card {
     min-height: 190px;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-header {
+    padding-block: 10px;
+  }
+
+  .site-nav {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+
+  .header-controls {
+    gap: 5px;
+  }
+
+  .header-controls > .language-toggle,
+  .settings-summary {
+    padding-inline: 6px;
   }
 }
 

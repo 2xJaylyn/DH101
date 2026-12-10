@@ -13,7 +13,7 @@ const spanishText = {
   "About": "Acerca de mí",
   "Curriculum": "Currículum",
   "Ethics": "Ética",
-  "Language and reading settings": "Configuración de idioma y lectura",
+  "Read-aloud controls": "Controles de lectura en voz alta",
   "DH 101 · Fall 2026": "DH 101 · Otoño de 2026",
   "Digital Humanities": "Humanidades Digitales",
   "in practice.": "en la práctica.",
@@ -137,7 +137,7 @@ const spanishText = {
   "The page uses headings and navigation landmarks to organize the content. Links describe their destinations rather than using phrases such as “click here.”": "La página usa encabezados y regiones de navegación para organizar el contenido. Los enlaces describen sus destinos en lugar de usar frases como «haz clic aquí».",
   "Interactive elements can be reached by keyboard and show a visible focus outline. Project tabs support arrow-key navigation, and the theme switch is a labeled button whose state is announced to assistive technology.": "Se puede acceder a los elementos interactivos con el teclado y muestran un contorno de enfoque visible. Las pestañas de los proyectos admiten la navegación con las flechas, y el botón de tema tiene una etiqueta cuyo estado se comunica a las tecnologías de asistencia.",
   "The site offers light and dark themes, and initially follows the device's preferred color scheme unless a theme has already been saved.": "El sitio ofrece temas claro y oscuro, y al principio sigue el esquema de color preferido del dispositivo, a menos que ya se haya guardado un tema.",
-  "The Read aloud menu also lets visitors switch the portfolio interface and project pages between English and Spanish.": "El menú «Leer en voz alta» también permite cambiar entre inglés y español en la interfaz del portafolio y en las páginas de los proyectos.",
+  "The language switch in the site header lets visitors view the portfolio interface and project pages in English or Spanish.": "El selector de idioma en el encabezado del sitio permite ver la interfaz del portafolio y las páginas de los proyectos en inglés o español.",
   "Read-aloud controls use the browser's speech feature to read visible page text and image descriptions. Text inside some embedded external content may not be available; voices and languages depend on the visitor's device and browser.": "Los controles de lectura en voz alta usan la función de voz del navegador para leer el texto visible y las descripciones de las imágenes. Es posible que no se pueda acceder al texto de algunos contenidos externos incrustados; las voces y los idiomas dependen del dispositivo y del navegador del visitante.",
   "Color contrast": "Contraste de color",
   "I checked the site's text colors with the": "Revisé los colores del texto del sitio con el",
@@ -299,7 +299,10 @@ function updateSettingsLabels() {
   if (languageToggle) {
     const targetLanguage = language === "es" ? "en" : "es";
     languageToggle.querySelector(".language-label").textContent = targetLanguage === "es" ? "Español" : "English";
-    languageToggle.setAttribute("aria-label", targetLanguage === "es" ? "Switch language to Spanish" : "Switch language to English");
+    languageToggle.setAttribute("aria-label", textFor(
+      targetLanguage === "es" ? "Switch language to Spanish" : "Switch language to English",
+      targetLanguage === "es" ? "Cambiar el idioma a español" : "Cambiar el idioma a inglés"
+    ));
   }
   if (readAloudToggle) {
     readAloudToggle.textContent = textFor("Read this page aloud", "Leer esta página en voz alta");
@@ -384,6 +387,20 @@ function getReadablePageText(main) {
   };
 }
 
+function getPreferredVoice(languageCode) {
+  const voices = window.speechSynthesis.getVoices()
+    .filter(voice => voice.lang.toLowerCase().startsWith(languageCode));
+  const preferredNames = {
+    en: ["zira", "jenny", "aria", "samantha", "victoria", "karen", "hazel", "ava", "female"],
+    es: ["paulina", "helena", "laura", "sabina", "monica", "lucia", "sofia", "elena", "paloma", "female"]
+  }[languageCode] || [];
+  const preferredVoice = voices.find(voice => {
+    const name = voice.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    return preferredNames.some(preferredName => name.includes(preferredName));
+  });
+  return preferredVoice || voices.find(voice => voice.default) || voices[0];
+}
+
 translateStaticContent();
 updateThemeToggle();
 updateSettingsLabels();
@@ -465,9 +482,10 @@ if (readAloudToggle && pauseToggle && speechStop && speechStatus) {
       segments.forEach((segment, index) => {
         const utterance = new SpeechSynthesisUtterance(segment.text);
         utterance.lang = segment.language === "es" ? "es-ES" : "en-US";
-        const preferredVoice = window.speechSynthesis.getVoices()
-          .find(voice => voice.lang.toLowerCase().startsWith(segment.language));
+        const preferredVoice = getPreferredVoice(segment.language);
         if (preferredVoice) utterance.voice = preferredVoice;
+        utterance.rate = 0.96;
+        utterance.pitch = 1.04;
         utterance.onend = () => {
           if (runId === speechRunId && index === segments.length - 1) {
             setSpeechControls(false);

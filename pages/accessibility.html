@@ -16,27 +16,29 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="../index.html" aria-label="Jaylyn, home">J<span>.</span></a>
+    <a class="wordmark" href="../index.html" aria-label="Jaylyn Hayward, home">Jaylyn Hayward</a>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="../index.html#makes">Projects</a>
       <a href="../index.html#about">About</a>
       <a href="../curriculum.html">Curriculum</a>
       <a href="../index.html#ethics">Ethics</a>
+    </nav>
+    <div class="header-controls">
+      <button class="language-toggle" type="button" aria-label="Switch language to Spanish"><span class="language-label">Español</span></button>
       <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
         <span class="theme-icon" aria-hidden="true">◐</span>
         <span class="theme-label">Dark mode</span>
       </button>
       <details class="site-settings">
         <summary class="settings-summary">Read aloud</summary>
-        <div class="settings-panel" role="group" aria-label="Language and reading settings">
-          <button class="language-toggle" type="button" aria-label="Switch language to Spanish"><span class="language-label">Español</span></button>
+        <div class="settings-panel" role="group" aria-label="Read-aloud controls">
           <button class="read-aloud-toggle" type="button">Read this page aloud</button>
           <button class="speech-pause" type="button" hidden>Pause</button>
           <button class="speech-stop" type="button" hidden>Stop</button>
           <span class="speech-status visually-hidden" role="status" aria-live="polite"></span>
         </div>
       </details>
-    </nav>
+    </div>
   </header>
 
   <main class="section accessibility-page" id="top">
@@ -49,7 +51,7 @@
       <li>The page uses headings and navigation landmarks to organize the content. Links describe their destinations rather than using phrases such as “click here.”</li>
       <li>Interactive elements can be reached by keyboard and show a visible focus outline. Project tabs support arrow-key navigation, and the theme switch is a labeled button whose state is announced to assistive technology.</li>
       <li>The site offers light and dark themes, and initially follows the device's preferred color scheme unless a theme has already been saved.</li>
-      <li>The Read aloud menu also lets visitors switch the portfolio interface and project pages between English and Spanish.</li>
+      <li>The language switch in the site header lets visitors view the portfolio interface and project pages in English or Spanish.</li>
       <li>Read-aloud controls use the browser's speech feature to read visible page text and image descriptions. Text inside some embedded external content may not be available; voices and languages depend on the visitor's device and browser.</li>
     </ul>
 
