@@ -2,8 +2,6 @@
 
 ## The Artifact
 
-[Download the original Make 12 - Jay Word document](Make%2012%20-%20Jay.docx)
-
 ![AI Presidency news report imagining a chatbot presidency in 2052](ai-presidency-news-post.png)
 
 [Download the Make 12 Word submission](Make%2012%20-%20Jay.docx)
