@@ -168,8 +168,8 @@ const spanishText = {
   "Stop": "Detener",
   "Switch to light mode": "Cambiar al modo claro",
   "Switch to dark mode": "Cambiar al modo oscuro",
-  "Switch language to Spanish": "Cambiar el idioma a español",
-  "Switch language to English": "Cambiar el idioma a inglés",
+  "Español: switch language to Spanish": "Español: cambiar el idioma a español",
+  "English: switch language to English": "English: cambiar el idioma a inglés",
   "Read page aloud": "Leer esta página en voz alta",
   "Pause reading": "Pausar la lectura",
   "Resume reading": "Reanudar la lectura",
@@ -303,8 +303,8 @@ function updateSettingsLabels() {
     const targetLanguage = language === "es" ? "en" : "es";
     languageToggle.querySelector(".language-label").textContent = targetLanguage === "es" ? "Español" : "English";
     languageToggle.setAttribute("aria-label", textFor(
-      targetLanguage === "es" ? "Switch language to Spanish" : "Switch language to English",
-      targetLanguage === "es" ? "Cambiar el idioma a español" : "Cambiar el idioma a inglés"
+      targetLanguage === "es" ? "Español: switch language to Spanish" : "English: switch language to English",
+      targetLanguage === "es" ? "Español: cambiar el idioma a español" : "English: cambiar el idioma a inglés"
     ));
   }
   if (readAloudToggle) {
