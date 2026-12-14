@@ -226,7 +226,7 @@ const spanishText = {
   "Make 12 · Week 13": "Proyecto 12 · Semana 13",
   "AI-generated portrait from the first prompt": "Retrato generado por IA a partir del primer prompt",
   "Six-panel comic about Jaylyn's skateboarding story": "Cómic de seis viñetas sobre la historia de Jaylyn con el monopatín",
-  "Voyant visualization with Gutenberg boilerplate among the frequent terms in the Cask of Amontillado corpus": "Visualización de Voyant con texto preliminar de Gutenberg entre los términos frecuentes del corpus de El barril de amontillado",
+  "Voyant word cloud with Gutenberg boilerplate among the frequent terms in the Cask of Amontillado corpus": "Nube de palabras de Voyant con texto preliminar de Gutenberg entre los términos frecuentes del corpus de El barril de amontillado",
   "Social media platform network diagram": "Diagrama de la red de plataformas de redes sociales",
   "First image-series concept for a Spanish-learning travel channel": "Primer concepto de la serie de imágenes para un canal de viajes para aprender español",
   "Content moderation infographic about platform review labor": "Infografía sobre el trabajo de revisión en la moderación de contenido de plataformas",

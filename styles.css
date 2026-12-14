@@ -625,6 +625,10 @@ h2 {
   background: var(--surface);
 }
 
+.exhibit-art--voyant {
+  background: #fff;
+}
+
 .exhibit-art--contain > img {
   object-fit: contain;
 }

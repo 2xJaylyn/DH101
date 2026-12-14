@@ -6,7 +6,7 @@
 
 [Ver la documentación completa de la serie de imágenes](image-series-prompt-engineering.md)
 
-El proyecto utiliza una fotografía de referencia subida y una serie de indicaciones para crear un banner sobre aprendizaje del español y viajes para YouTube, TikTok e Instagram. La referencia combina la identidad dominicana de Jaylyn, temas de viajes a Madrid o República Dominicana, comida, museos, escuela, amigos y una marca reconocible de redes sociales.
+El proyecto utiliza una fotografía de referencia subida y una serie de indicaciones para crear un banner sobre aprendizaje del español y viajes para YouTube, TikTok e Instagram. La fotografía de referencia muestra a Jaylyn sosteniendo la bandera dominicana. Jaylyn es afroamericana y habla español con acento dominicano, que aprendió y adquirió mientras aprendía el idioma. El proyecto combina esa conexión con el español dominicano, temas de viajes a Madrid o República Dominicana, comida, museos, escuela, amigos y una marca reconocible de redes sociales.
 
 La serie de imágenes presentada incluye el banner inicial, una variación estilo caricatura, una variación profesional y una variación final inspirada en superhéroes.
 
@@ -18,7 +18,7 @@ La primera indicación al estilo de Spider-Man fue bloqueada porque hacía refer
 
 ## Reflexión
 
-La persona humana controló la fotografía original, la identidad del sujeto, los temas culturales y la dirección de cada revisión. La IA controló la composición, los lugares emblemáticos, los colores, el encuadre y algunos detalles visuales. Las indicaciones repetidas mostraron que una solicitud más complicada o altamente estilizada puede cambiar más que el estilo previsto.
+La persona humana controló la fotografía original, la forma de describir al sujeto, los temas culturales y la dirección de cada revisión. La IA controló la composición, los lugares emblemáticos, los colores, el encuadre y algunos detalles visuales. Las indicaciones repetidas mostraron que una solicitud más complicada o altamente estilizada puede cambiar más que el estilo previsto.
 
 Juzgué los resultados por el grado en que se ajustaban a mi marca prevista de aprendizaje del español y viajes, en lugar de asumir que cada detalle generado era preciso. Según mi experiencia, las iteraciones posteriores se apartaron cada vez más de la imagen original y pudieron alterar rostros, estructuras corporales y composición. Esa tensión desafió la idea de que un sistema de IA simplemente sigue las instrucciones de una persona.
 

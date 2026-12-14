@@ -6,8 +6,6 @@
 
 [Descargar el PDF de diseño del juego y declaraciones sobre IA](game-design-and-ai-statements.pdf)
 
-Eva presentó el juego de Twine en nombre de ambos colaboradores porque la presentación de Jaylyn no estaba siendo aceptada por la interfaz de Canvas.
-
 ## Notas del proceso
 
 El juego transcurre en un templo azteca en México. La persona jugadora responde preguntas de aprendizaje del español en tres pisos, con dificultad creciente y tres finales posibles según las respuestas correctas.

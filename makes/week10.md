@@ -6,8 +6,6 @@
 
 [Download the game-design and AI statements PDF](game-design-and-ai-statements.pdf)
 
-Eva submitted the Twine game on behalf of both contributors because Jaylyn's submission was not being accepted by the Canvas interface.
-
 ## Process Notes
 
 The game is set in an Aztec temple in Mexico. The player answers Spanish-learning questions across three floors, with increasing difficulty and three possible endings based on correct answers.

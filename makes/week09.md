@@ -6,7 +6,7 @@
 
 [View the full image-series documentation](image-series-prompt-engineering.md)
 
-The project uses an uploaded reference photo and a series of prompts to create a Spanish-learning and travel banner for YouTube, TikTok, and Instagram. The reference combines Jaylyn's Dominican identity, Madrid or Dominican travel themes, food, museums, school, friends, and recognizable social-media branding.
+The project uses an uploaded reference photo and a series of prompts to create a Spanish-learning and travel banner for YouTube, TikTok, and Instagram. The reference photo shows Jaylyn holding the Dominican flag. Jaylyn is African American and speaks Spanish with a Dominican accent, which Jaylyn learned and picked up while learning the language. The project combines that connection to Dominican Spanish, Madrid or Dominican travel themes, food, museums, school, friends, and recognizable social-media branding.
 
 The submitted image series includes the initial banner, a cartoon-style variation, a professional-style variation, and a final superhero-inspired variation.
 
@@ -18,7 +18,7 @@ The first Spider-Man-style prompt was blocked because it closely referenced thir
 
 ## Reflection
 
-The human controlled the source photograph, subject identity, cultural themes, and direction of each revision. The AI controlled composition, landmarks, colors, framing, and some visual details. Repeated prompting showed that a more complicated or highly stylized request can change more than the intended style.
+The human controlled the source photograph, how the subject is described, cultural themes, and direction of each revision. The AI controlled composition, landmarks, colors, framing, and some visual details. Repeated prompting showed that a more complicated or highly stylized request can change more than the intended style.
 
 I judged the outputs by how well they fit my intended Spanish-learning and travel branding rather than assuming that every generated detail was accurate. In my experience, later iterations were increasingly divergent from the original image and could alter faces, body structure, and composition. That tension challenged the idea that an AI system simply follows a human's instructions.
 
