@@ -14,11 +14,11 @@ I used an image generator to explore a banner and profile-picture concept for a 
 
 ### First banner result
 
-![First generated banner concept, with travel and cultural scenes surrounding Jaylyn.](image-series/first-result.png)
+![First generated banner concept, with travel and cultural scenes surrounding Jaylyn.](image-series/first-result.jpg)
 
 ### Cartoon version
 
-![Cartoon-style variation of the banner concept.](image-series/cartoon-version.png)
+![Cartoon-style variation of the banner concept.](image-series/cartoon-version.jpg)
 
 Prompt: “now make this into a cartoony version”
 
@@ -26,13 +26,13 @@ The generated description called it a strong, colorful style for a Spanish-learn
 
 ### Professional version
 
-![Professional-style variation of the banner concept.](image-series/professional-version.png)
+![Professional-style variation of the banner concept.](image-series/professional-version.jpg)
 
 Prompt: “wait next, can you try a super professional look”
 
 ### Final stylized version
 
-![Final stylized variation after revising the prompt.](image-series/final-stylized-version.png)
+![Final stylized variation after revising the prompt.](image-series/final-stylized-version.jpg)
 
 Prompt: “can you now go for a spiderman movie look or just spiderman type a thing”
 

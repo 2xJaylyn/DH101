@@ -8,13 +8,13 @@ Usé una descripción escrita de mi apariencia para pedirle a un generador de im
 
 ### Primera indicación
 
-![Retrato de primer plano tipo selfie generado por IA a partir de mi descripción escrita, que muestra a un hombre negro de piel oscura con rastas rojizas-castañas hasta los hombros y una camisa negra](week02-ai-selfie-prompt1.png)
+![Retrato de primer plano tipo selfie generado por IA a partir de mi descripción escrita, que muestra a un hombre negro de piel oscura con rastas rojizas-castañas hasta los hombros y una camisa negra](week02-ai-selfie-prompt1.jpg)
 
 Para mi primera indicación, describí mi piel oscura, mis rastas de color jengibre hasta los hombros en un estilo de trenzado de doble hebra, mis ojos marrón oscuro y otros rasgos faciales.
 
 ### Indicación revisada
 
-![Segundo retrato tipo selfie generado por IA a partir de mi descripción revisada, que muestra a la misma persona con rastas rojizas-castañas y una apariencia más oscura y menos pulida](week02-ai-selfie-prompt2.png)
+![Segundo retrato tipo selfie generado por IA a partir de mi descripción revisada, que muestra a la misma persona con rastas rojizas-castañas y una apariencia más oscura y menos pulida](week02-ai-selfie-prompt2.jpg)
 
 En mi indicación de seguimiento, aclaré que soy un chico y que mi corte de cabello y mis rastas no habían sido retocados recientemente. También pedí un tono de piel más oscuro y ojos que parecieran menos pulidos.
 

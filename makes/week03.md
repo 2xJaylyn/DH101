@@ -8,7 +8,7 @@
 
 ### Comic Preview
 
-![Six-panel comic showing the skateboard story from the start through the crash and ending](comic-preview/comic-only.png)
+![Six-panel comic showing the skateboard story from the start through the crash and ending](comic-preview/comic-only.jpg)
 
 ## Process Notes
 

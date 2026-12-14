@@ -8,13 +8,13 @@ I used a written description of my appearance to ask an AI image generator to cr
 
 ### First prompt
 
-![AI-generated selfie-style close-up portrait based on my written description, showing a dark-skinned Black man with shoulder-length reddish-brown locs and a black shirt](week02-ai-selfie-prompt1.png)
+![AI-generated selfie-style close-up portrait based on my written description, showing a dark-skinned Black man with shoulder-length reddish-brown locs and a black shirt](week02-ai-selfie-prompt1.jpg)
 
 For my first prompt, I described my dark skin, shoulder-length ginger-colored locs in a double-strand twist style, dark brown eyes, and other facial features.
 
 ### Revised prompt
 
-![Second AI-generated selfie-style portrait based on my revised description, showing the same person with reddish-brown locs and a darker, less polished appearance](week02-ai-selfie-prompt2.png)
+![Second AI-generated selfie-style portrait based on my revised description, showing the same person with reddish-brown locs and a darker, less polished appearance](week02-ai-selfie-prompt2.jpg)
 
 In my follow-up prompt, I clarified that I am a boy, and that my haircut and locs had not been freshly retouched. I also asked for a darker skin tone and less polished-looking eyes.
 

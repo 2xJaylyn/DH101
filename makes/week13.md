@@ -2,7 +2,7 @@
 
 ## The Artifact
 
-![AI Presidency news report imagining a chatbot presidency in 2052](ai-presidency-news-post.png)
+![AI Presidency news report imagining a chatbot presidency in 2052](ai-presidency-news-post.jpg)
 
 [Download the Make 12 Word submission](Make%2012%20-%20Jay.docx)
 

@@ -2,7 +2,7 @@
 
 ## El artefacto
 
-![Reportaje noticioso de IA que imagina una presidencia mediante chatbot en 2052](ai-presidency-news-post.png)
+![Reportaje noticioso de IA que imagina una presidencia mediante chatbot en 2052](ai-presidency-news-post.jpg)
 
 [Descargar la presentación en Word del Trabajo 12](Make%2012%20-%20Jay.docx)
 

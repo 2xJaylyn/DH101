@@ -104,22 +104,22 @@ const embeds = {
     kind: "gallery",
     images: [
       {
-        src: "makes/image-series/first-result.png",
+        src: "makes/image-series/first-result.jpg",
         alt: "Initial Spanish-learning and travel banner concept",
         caption: "Initial banner"
       },
       {
-        src: "makes/image-series/cartoon-version.png",
+        src: "makes/image-series/cartoon-version.jpg",
         alt: "Cartoon-style variation of the Spanish-learning and travel banner",
         caption: "Cartoon variation"
       },
       {
-        src: "makes/image-series/professional-version.png",
+        src: "makes/image-series/professional-version.jpg",
         alt: "Professional-style variation of the Spanish-learning and travel banner",
         caption: "Professional variation"
       },
       {
-        src: "makes/image-series/final-stylized-version.png",
+        src: "makes/image-series/final-stylized-version.jpg",
         alt: "Final superhero-inspired variation of the Spanish-learning and travel banner",
         caption: "Final stylized variation"
       }

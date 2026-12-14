@@ -8,7 +8,7 @@
 
 ### Vista previa del cómic
 
-![Cómic de seis viñetas que muestra la historia del monopatín desde el inicio hasta la caída y el desenlace](comic-preview/comic-only.png)
+![Cómic de seis viñetas que muestra la historia del monopatín desde el inicio hasta la caída y el desenlace](comic-preview/comic-only.jpg)
 
 ## Notas del proceso
 

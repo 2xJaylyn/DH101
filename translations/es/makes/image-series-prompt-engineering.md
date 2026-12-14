@@ -14,11 +14,11 @@ Usé un generador de imágenes para explorar un concepto de banner e imagen de p
 
 ### Primer resultado del banner
 
-![Primer concepto de banner generado, con escenas de viajes y cultura rodeando a Jaylyn.](image-series/first-result.png)
+![Primer concepto de banner generado, con escenas de viajes y cultura rodeando a Jaylyn.](image-series/first-result.jpg)
 
 ### Versión de caricatura
 
-![Variación estilo caricatura del concepto de banner.](image-series/cartoon-version.png)
+![Variación estilo caricatura del concepto de banner.](image-series/cartoon-version.jpg)
 
 Indicación: «ahora convierte esto en una versión de caricatura»
 
@@ -26,13 +26,13 @@ La descripción generada lo llamó un estilo fuerte y colorido para una marca de
 
 ### Versión profesional
 
-![Variación de estilo profesional del concepto de banner.](image-series/professional-version.png)
+![Variación de estilo profesional del concepto de banner.](image-series/professional-version.jpg)
 
 Indicación: «espera, después, ¿puedes probar un aspecto súper profesional?»
 
 ### Versión estilizada final
 
-![Versión estilizada final después de revisar la indicación.](image-series/final-stylized-version.png)
+![Versión estilizada final después de revisar la indicación.](image-series/final-stylized-version.jpg)
 
 Indicación: «¿puedes ahora ir por el aspecto de una película de Spider-Man o simplemente por algo de tipo Spider-Man?»
 

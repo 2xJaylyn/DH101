@@ -6,6 +6,7 @@ AI systems raise sustainability and ethical questions about electricity and wate
 
 - This is a static site: it uses HTML, CSS, JavaScript, Markdown, and local files without a heavy framework or application server.
 - It does not use analytics trackers or paid embeds. External maps and visualizations open only when I link to them.
+- I compressed the portfolio's largest images, converting eight large PNGs to JPEGs and resizing two photos. Together they dropped from about 25 MB to about 3 MB, so pages load faster and use less data and energy. I also deleted a duplicate copy of the Make 12 image.
 - Images and PDFs are linked from the repository instead of being loaded from third-party private downloads.
 - The homepage uses a single copy of the featured GIF rather than duplicating the same media.
 - AI was used selectively for image, text, coding, and portfolio-editing tasks, and each project distinguishes generated output from my own choices.

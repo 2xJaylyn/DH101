@@ -6,6 +6,7 @@ Los sistemas de IA plantean preguntas de sostenibilidad y ética sobre el uso de
 
 - Este es un sitio estático: utiliza HTML, CSS, JavaScript, Markdown y archivos locales, sin un framework pesado ni un servidor de aplicaciones.
 - No utiliza rastreadores de analítica ni incrustaciones de pago. Los mapas y las visualizaciones externas se abren únicamente cuando incluyo un enlace a ellos.
+- Comprimí las imágenes más grandes del portafolio: convertí ocho PNG grandes a JPEG y redimensioné dos fotos. Juntas bajaron de unos 25 MB a unos 3 MB, por lo que las páginas cargan más rápido y usan menos datos y energía. También eliminé una copia duplicada de la imagen del Trabajo 12.
 - Las imágenes y los PDF se enlazan desde el repositorio en lugar de cargarse desde descargas privadas de terceros.
 - La página de inicio usa una sola copia del GIF destacado en lugar de duplicar el mismo contenido multimedia.
 - La IA se utilizó de manera selectiva para tareas de imágenes, texto, programación y edición del portafolio, y cada proyecto distingue el contenido generado de mis propias decisiones.
