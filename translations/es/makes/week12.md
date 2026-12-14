@@ -39,5 +39,5 @@ La IA puede ser más sostenible si las empresas informan del uso a nivel de inst
 
 - **Herramientas:** Los registros públicos de la ciudad, los informes de OPB y *Atlas of AI* de Kate Crawford fundamentaron la investigación. GitHub Copilot ayudó con la organización de fuentes, la redacción y la visualización codificada.
 - **Detalles personales:** Proporcioné una estimación de aproximadamente tres indicaciones de ChatGPT en una semana típica para trabajar en miniaturas de YouTube, además de mi reflexión sobre reducir el uso rutinario conservando usos útiles.
-- **Decisiones humanas:** Elegí la Pista B y proporcioné los detalles de mi uso personal y los cambios de conducta previstos. Soy responsable de revisar y aprobar el borrador antes de presentarlo.
+- **Decisiones humanas:** Elegí la Pista B, proporcioné los detalles de mi uso personal y los cambios de conducta previstos, revisé las fuentes y aprobé el texto final.
 - **Limitaciones:** No se afirma ninguna estimación personal de huella hídrica. El gráfico utiliza entregas medidas por los medidores municipales y no las equipara con el agua consumida por refrigeración.

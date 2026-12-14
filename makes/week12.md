@@ -39,5 +39,5 @@ AI can be more sustainable if companies report facility-level use, adopt efficie
 
 - **Tools:** Public city records, OPB reporting, and Kate Crawford’s *Atlas of AI* informed the research. GitHub Copilot assisted with source organization, drafting, and the coded visualization.
 - **Personal details:** I supplied an estimate of about three ChatGPT prompts in a typical week for YouTube thumbnail work, along with my reflection about reducing routine use while retaining helpful uses.
-- **Human decisions:** I chose Track B and supplied my personal-use details and intended behavior changes. I remain responsible for reviewing and approving the draft before submission.
+- **Human decisions:** I chose Track B, supplied my personal-use details and intended behavior changes, reviewed the sources, and approved the final text.
 - **Limitations:** No personal water-footprint estimate is claimed. The chart uses city-metered deliveries and does not equate them with water consumed by cooling.

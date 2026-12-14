@@ -19,7 +19,7 @@ The process made clear the difference between source, generation, and human deci
 The result also shows why attribution matters: claiming the generated face or every visual detail as purely human work would misrepresent the process. I should identify which components came from AI, which came from the existing meme, and which came from my editing decisions. Those distinctions prevent visual fluency from becoming an excuse to hide the labor and sources behind the final artifact.
 
 ## Attribution & AI Use
-- **Tool:** AI-assisted image generation followed by GIF/remix editing.
+- **Tool:** ChatGPT to create the AI face, and VS Code to build the moving GIF.
 - **Source:** IShowSpeed “Please Speed, I need this” meme.
-- **What AI generated:** The visual basis and generated details used in the meme.
+- **What AI generated:** ChatGPT blended IShowSpeed's face with mine to make the AI face used in the meme.
 - **What I changed or decided:** I selected the selfie, the remix structure, pacing, zoom, laughter effects, and subtitles.

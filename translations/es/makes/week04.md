@@ -19,7 +19,7 @@ El proceso dejó clara la diferencia entre fuente, generación y decisión human
 El resultado también muestra por qué importa la atribución: afirmar que la cara generada o cada detalle visual son obra puramente humana tergiversaría el proceso. Debería identificar qué componentes procedieron de la IA, cuáles del meme existente y cuáles de mis decisiones de edición. Estas distinciones impiden que la fluidez visual se convierta en una excusa para ocultar el trabajo y las fuentes que hay detrás del artefacto final.
 
 ## Atribución y uso de IA
-- **Herramienta:** Generación de imágenes asistida por IA seguida de edición y remix en GIF.
+- **Herramienta:** ChatGPT para crear el rostro con IA y VS Code para construir el GIF en movimiento.
 - **Fuente:** Meme «Please Speed, I need this» de IShowSpeed.
-- **Qué generó la IA:** La base visual y los detalles generados utilizados en el meme.
+- **Qué generó la IA:** ChatGPT combinó el rostro de IShowSpeed con el mío para crear el rostro con IA usado en el meme.
 - **Qué cambié o decidí:** Seleccioné el autorretrato, la estructura del remix, el ritmo, el acercamiento, los efectos de risa y los subtítulos.
