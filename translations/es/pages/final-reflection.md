@@ -14,7 +14,7 @@ El Trabajo 7 y el proyecto de redes de la Semana 8 examinaron la visibilidad y e
 
 Los trabajos del semestre no apuntan hacia una respuesta definitiva sobre qué hace a una persona humana. En cambio, sugieren que el significado humano proviene del juicio situado: elegir qué evidencia confiar, cómo representar a las personas, qué historias contar, qué revisar y cómo revelar la ayuda de la IA. La IA puede producir patrones y opciones rápidamente, pero las personas siguen siendo responsables del contexto, las limitaciones, las fuentes y las consecuencias del trabajo final.
 
-### Referencias de las lecturas del curso
+## Referencias de las lecturas del curso
 
 - D'Ignazio, Catherine y Lauren F. Klein. *Data Feminism*. MIT Press, 2020.
 - Crawford, Kate. *Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence*. Yale University Press, 2021.

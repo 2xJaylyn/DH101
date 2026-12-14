@@ -208,6 +208,20 @@ button {
   border: 0;
 }
 
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--text);
+  color: var(--background);
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
 .theme-toggle:hover {
   border-color: var(--accent);
   background: var(--accent-soft);

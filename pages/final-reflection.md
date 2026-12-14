@@ -14,7 +14,7 @@ Kate Crawford's *Atlas of AI* similarly treats AI as material infrastructure rat
 
 The semester's makes do not point toward a final answer about what makes a person human. Instead, they suggest that human meaning comes from situated judgment: choosing which evidence to trust, how to represent people, which stories to tell, what to revise, and how to disclose AI assistance. AI can produce patterns and options quickly, but people remain responsible for the context, limits, sources, and consequences of the final work.
 
-### Course Reading References
+## Course Reading References
 
 - D'Ignazio, Catherine, and Lauren F. Klein. *Data Feminism*. MIT Press, 2020.
 - Crawford, Kate. *Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence*. Yale University Press, 2021.
