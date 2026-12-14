@@ -34,6 +34,15 @@
         <summary class="settings-summary">Read aloud</summary>
         <div class="settings-panel" role="group" aria-label="Read-aloud controls">
           <button class="read-aloud-toggle" type="button">Read this page aloud</button>
+          <label class="speech-speed-field"><span class="speech-speed-label">Speed</span>
+            <select class="speech-speed">
+              <option value="0.75">0.75×</option>
+              <option value="1" selected>1×</option>
+              <option value="1.25">1.25×</option>
+              <option value="1.5">1.5×</option>
+              <option value="2">2×</option>
+            </select>
+          </label>
           <button class="speech-pause" type="button" hidden>Pause</button>
           <button class="speech-stop" type="button" hidden>Stop</button>
           <span class="speech-status visually-hidden" role="status" aria-live="polite"></span>

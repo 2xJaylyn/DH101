@@ -256,6 +256,8 @@ const languageToggle = document.querySelector(".language-toggle");
 const readAloudToggle = document.querySelector(".read-aloud-toggle");
 const pauseToggle = document.querySelector(".speech-pause");
 const speechStop = document.querySelector(".speech-stop");
+const speedSelect = document.querySelector(".speech-speed");
+let currentSpeech = null;
 const speechStatus = document.querySelector(".speech-status");
 const projectFilterGroup = document.querySelector(".project-filters");
 const projectFilters = [...document.querySelectorAll("[data-project-filter]")];
@@ -323,6 +325,8 @@ function updateSettingsLabels() {
     speechStop.textContent = textFor("Stop", "Detener");
     speechStop.setAttribute("aria-label", textFor("Stop reading", "Detener la lectura"));
   }
+  const speedLabel = document.querySelector(".speech-speed-label");
+  if (speedLabel) speedLabel.textContent = textFor("Speed", "Velocidad");
 }
 
 function updateThemeToggle() {
@@ -338,10 +342,66 @@ function updateThemeToggle() {
   themeIcon.textContent = isDark ? "☼" : "◐";
 }
 
+function clearSpokenHighlight() {
+  if (window.CSS && CSS.highlights) {
+    CSS.highlights.delete("read-word");
+    CSS.highlights.delete("read-sentence");
+  }
+}
+
+function highlightSpoken(segment, charIndex, charLength) {
+  if (!(window.CSS && CSS.highlights) || typeof Highlight === "undefined" || !segment.map) return;
+  const { text, map } = segment;
+  let wordEnd = charLength ? charIndex + charLength : charIndex;
+  if (!charLength) while (wordEnd < text.length && !/\s/.test(text[wordEnd])) wordEnd += 1;
+  const lastMapped = index => {
+    while (index > charIndex && !map[index]) index -= 1;
+    return map[index];
+  };
+  const wordStart = map[charIndex];
+  const wordLast = lastMapped(wordEnd - 1);
+  if (!wordStart || !wordLast) return;
+
+  const breaks = map.breaks || [];
+  const blockStart = breaks.filter(b => b <= charIndex).pop() ?? -1;
+  const blockEnd = breaks.find(b => b > charIndex) ?? text.length;
+  const before = text.slice(Math.max(0, charIndex - 800, blockStart + 1), charIndex);
+  const previousEnd = [...before.matchAll(/[.!?]["”’»)]*\s+/g)].pop();
+  const windowStart = Math.max(0, charIndex - 800, blockStart + 1);
+  const sentenceStartIndex = previousEnd
+    ? windowStart + previousEnd.index + previousEnd[0].length
+    : windowStart;
+  const nextEnd = text.slice(charIndex, blockEnd).match(/[.!?]["”’»)]*(?=\s|$)/);
+  const sentenceEndIndex = nextEnd ? charIndex + nextEnd.index + nextEnd[0].length : blockEnd;
+  const sentenceStart = map[sentenceStartIndex] || wordStart;
+  const sentenceLast = lastMapped(sentenceEndIndex - 1) || wordLast;
+
+  const wordRange = new Range();
+  wordRange.setStart(wordStart.node, wordStart.offset);
+  wordRange.setEnd(wordLast.node, wordLast.offset + 1);
+  const sentenceRange = new Range();
+  sentenceRange.setStart(sentenceStart.node, sentenceStart.offset);
+  sentenceRange.setEnd(sentenceLast.node, sentenceLast.offset + 1);
+
+  const wordHighlight = new Highlight(wordRange);
+  wordHighlight.priority = 1;
+  CSS.highlights.set("read-sentence", new Highlight(sentenceRange));
+  CSS.highlights.set("read-word", wordHighlight);
+
+  const rect = wordRange.getBoundingClientRect();
+  if (rect.top < 90 || rect.bottom > window.innerHeight - 90) {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    wordStart.node.parentElement.scrollIntoView({ block: "center", behavior: reduceMotion ? "auto" : "smooth" });
+  }
+}
+
 function setSpeechControls(active) {
   pauseToggle.hidden = !active;
   speechStop.hidden = !active;
-  if (!active) readingPaused = false;
+  if (!active) {
+    readingPaused = false;
+    clearSpokenHighlight();
+  }
   updateSettingsLabels();
 }
 
@@ -353,17 +413,76 @@ function stopReading(showStatus) {
   if (showStatus) speechStatus.textContent = textFor("Reading stopped.", "Lectura detenida.");
 }
 
+function getBlockAncestor(element, main, cache) {
+  const start = element;
+  while (element && element !== main) {
+    if (cache.has(element)) return cache.get(element);
+    if (!getComputedStyle(element).display.startsWith("inline")) {
+      cache.set(start, element);
+      return element;
+    }
+    element = element.parentElement;
+  }
+  return main;
+}
+
+// Builds the spoken text while remembering which DOM text node and offset each character came from, so the current word can be highlighted.
+function buildReadableText(main) {
+  let text = "";
+  const map = [];
+  map.breaks = [];
+  const blockCache = new Map();
+  let lastBlock = null;
+  let pendingSpace = false;
+  let pendingBreak = false;
+  const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      const parent = node.parentElement;
+      if (!parent || parent.closest("script, style, noscript, template, iframe")) return NodeFilter.FILTER_REJECT;
+      if (!parent.getClientRects().length || getComputedStyle(parent).visibility === "hidden") return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const block = getBlockAncestor(node.parentElement, main, blockCache);
+    if (lastBlock && block !== lastBlock) {
+      pendingSpace = true;
+      pendingBreak = true;
+    }
+    lastBlock = block;
+    const value = node.nodeValue;
+    for (let i = 0; i < value.length; i += 1) {
+      if (/\s/.test(value[i])) {
+        pendingSpace = true;
+      } else {
+        if (pendingSpace && text.length) {
+          if (pendingBreak) map.breaks.push(text.length);
+          text += " ";
+          map.push(null);
+        }
+        pendingSpace = false;
+        pendingBreak = false;
+        text += value[i];
+        map.push({ node, offset: i });
+      }
+    }
+  }
+  return { text, map };
+}
+
 function getReadablePageText(main) {
   const imageDescriptions = [];
   main.querySelectorAll("img[alt]").forEach(image => {
     if (image.getClientRects().length && image.alt.trim()) imageDescriptions.push(image.alt.trim());
   });
-  const pageText = [main.innerText, imageDescriptions.join(" ")]
+  const readable = buildReadableText(main);
+  const pageText = [readable.text, imageDescriptions.join(" ")]
     .filter(Boolean)
     .join(" ")
     .replace(/\s+/g, " ")
     .trim();
-  const segments = [{ text: pageText, language }];
+  const segments = [{ text: pageText, language, map: pageText.startsWith(readable.text) ? readable.map : null }];
   let hasRestrictedFrame = false;
   main.querySelectorAll("iframe").forEach(frame => {
     if (!frame.getClientRects().length) return;
@@ -472,25 +591,27 @@ if (readAloudToggle && pauseToggle && speechStop && speechStatus) {
       "Este navegador no admite lectura en voz alta."
     );
   } else {
-    readAloudToggle.addEventListener("click", () => {
-      const main = document.querySelector("main");
-      const { segments, hasRestrictedFrame } = main
-        ? getReadablePageText(main)
-        : { segments: [], hasRestrictedFrame: false };
-      if (!segments.length) {
-        speechStatus.textContent = textFor("There is no page text to read.", "No hay texto en la página para leer.");
-        return;
-      }
-
-      stopReading(false);
+    const speakSegments = (segments, firstIndex, firstChar) => {
       const runId = speechRunId;
       segments.forEach((segment, index) => {
-        const utterance = new SpeechSynthesisUtterance(segment.text);
+        if (index < firstIndex) return;
+        const start = index === firstIndex ? firstChar : 0;
+        const utterance = new SpeechSynthesisUtterance(segment.text.slice(start));
         utterance.lang = segment.language === "es" ? "es-ES" : "en-US";
         const preferredVoice = getPreferredVoice(segment.language);
         if (preferredVoice) utterance.voice = preferredVoice;
-        utterance.rate = 0.96;
+        utterance.rate = Number(speedSelect ? speedSelect.value : 1) || 1;
         utterance.pitch = 1.04;
+        utterance.onstart = () => {
+          if (runId !== speechRunId) return;
+          currentSpeech = { segments, index, charIndex: start };
+          highlightSpoken(segment, start, 0);
+        };
+        utterance.onboundary = event => {
+          if (runId !== speechRunId || event.name === "sentence") return;
+          currentSpeech = { segments, index, charIndex: start + event.charIndex };
+          highlightSpoken(segment, start + event.charIndex, event.charLength);
+        };
         utterance.onend = () => {
           if (runId === speechRunId && index === segments.length - 1) {
             setSpeechControls(false);
@@ -509,6 +630,36 @@ if (readAloudToggle && pauseToggle && speechStop && speechStatus) {
         };
         window.speechSynthesis.speak(utterance);
       });
+    };
+
+    if (speedSelect) {
+      const savedSpeed = localStorage.getItem("readSpeed");
+      if (savedSpeed && [...speedSelect.options].some(option => option.value === savedSpeed)) speedSelect.value = savedSpeed;
+      speedSelect.addEventListener("change", () => {
+        localStorage.setItem("readSpeed", speedSelect.value);
+        if (!currentSpeech || pauseToggle.hidden) return;
+        // Restart from the current word so the new speed applies right away.
+        const { segments, index, charIndex } = currentSpeech;
+        window.speechSynthesis.cancel();
+        speechRunId += 1;
+        readingPaused = false;
+        speakSegments(segments, index, charIndex);
+        setSpeechControls(true);
+      });
+    }
+
+    readAloudToggle.addEventListener("click", () => {
+      const main = document.querySelector("main");
+      const { segments, hasRestrictedFrame } = main
+        ? getReadablePageText(main)
+        : { segments: [], hasRestrictedFrame: false };
+      if (!segments.length) {
+        speechStatus.textContent = textFor("There is no page text to read.", "No hay texto en la página para leer.");
+        return;
+      }
+
+      stopReading(false);
+      speakSegments(segments, 0, 0);
       setSpeechControls(true);
       speechStatus.textContent = hasRestrictedFrame
         ? textFor(
