@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23176b87%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27sans-serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27white%27%3EJH%3C/text%3E%3C/svg%3E">
   <meta name="theme-color" content="#f2f7fa">
   <meta name="description" content="Accessibility information for Jaylyn's DH 101 portfolio.">
   <title>Accessibility Statement — Jaylyn</title>
@@ -100,6 +101,9 @@
       </table>
     </div>
     <p>The theme button's border also meets WCAG's 3:1 contrast requirement for user interface components: 4.08:1 in light mode and 6.86:1 in dark mode.</p>
+
+    <h2>Testing</h2>
+    <p>On December 14, 2026, I ran Lighthouse (Chrome DevTools) on the published home page, on both desktop and mobile. Both runs scored 100 for Accessibility and 100 for SEO. An earlier run found one issue: the language button's hidden label did not include its visible text, “Español.” I changed the label so it starts with the visible text, which lets voice-control and screen-reader users activate the button by the name they see.</p>
 
     <h2>Ongoing work</h2>
     <p>This portfolio is still in progress, and accessibility is an ongoing part of adding and revising work. I will continue to provide alt text for new images and review the site as it grows.</p>
